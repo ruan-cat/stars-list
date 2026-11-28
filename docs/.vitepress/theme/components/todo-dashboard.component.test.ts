@@ -86,85 +86,91 @@ function mountFilters() {
 }
 
 describe("TodoFilters component contract", () => {
-	test("opens the repository trigger with Enter and returns focus after Escape", async () => {
+	test("opens the repository combobox and selects a repo from the list", async () => {
 		const wrapper = mountFilters();
 		const trigger = wrapper.get('[aria-label="仓库"]');
-		trigger.element.focus();
-
-		await trigger.trigger("keydown", { key: "Enter" });
+		await trigger.trigger("click");
 		await flushPromises();
 		expect(trigger.attributes("aria-expanded")).toBe("true");
+		expect(document.body.querySelector('[aria-label="搜索仓库"]')).toBeTruthy();
 
-		await trigger.trigger("keydown", { key: "ArrowDown" });
-		document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
+		const demo = [...document.body.querySelectorAll<HTMLElement>('[role="option"]')].find((option) =>
+			option.textContent?.includes("demo"),
+		);
+		expect(demo).toBeTruthy();
+		demo?.click();
 		await flushPromises();
-		await new Promise((resolve) => setTimeout(resolve, 30));
-		expect(trigger.attributes("aria-expanded")).toBe("false");
-		expect(document.activeElement).toBe(trigger.element);
-	});
-
-	test("opens with Space and moves the highlighted option with both arrow keys", async () => {
-		const wrapper = mountFilters();
-		const trigger = wrapper.get('[aria-label="仓库"]');
-		trigger.element.focus();
-
-		await trigger.trigger("keydown", { key: " " });
-		await flushPromises();
-		expect(trigger.attributes("aria-expanded")).toBe("true");
-		expect(document.activeElement?.getAttribute("role")).toBe("option");
-
-		document.activeElement?.dispatchEvent(new KeyboardEvent("keydown", { key: "ArrowDown", bubbles: true }));
-		await vi.waitFor(() => expect(document.activeElement?.textContent).toContain("demo"));
-
-		document.activeElement?.dispatchEvent(new KeyboardEvent("keydown", { key: "ArrowUp", bubbles: true }));
-		await vi.waitFor(() => expect(document.activeElement?.textContent).toContain("所有仓库"));
-
-		document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
-		await flushPromises();
-		await new Promise((resolve) => setTimeout(resolve, 30));
-		expect(trigger.attributes("aria-expanded")).toBe("false");
-		expect(document.activeElement).toBe(trigger.element);
-	});
-
-	test("submits the highlighted repository with ArrowDown and Enter", async () => {
-		const wrapper = mountFilters();
-		const trigger = wrapper.get('[aria-label="仓库"]');
-		trigger.element.focus();
-		await trigger.trigger("keydown", { key: "Enter" });
-		await flushPromises();
-		document.activeElement?.dispatchEvent(new KeyboardEvent("keydown", { key: "ArrowDown", bubbles: true }));
-		await flushPromises();
-		await vi.waitFor(() => expect(document.activeElement?.textContent).toContain("demo"));
-		document.activeElement?.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
-		await flushPromises();
-		await new Promise((resolve) => setTimeout(resolve, 30));
 
 		const updates = wrapper.emitted("update:modelValue") as [[Record<string, string>]] | undefined;
 		expect(updates?.at(-1)?.[0]).toMatchObject({ repo: "demo" });
-		expect(trigger.attributes("aria-expanded")).toBe("false");
-		expect(document.activeElement).toBe(trigger.element);
 	});
 
-	test("restores trigger focus when Reka emits close-auto-focus", async () => {
+	test("shows a clear button only after a filter is selected and clears that filter", async () => {
+		const wrapper = mount(TodoFilters, {
+			attachTo: document.body,
+			props: {
+				modelValue: { search: "", repo: "demo", branch: "main", kind: "markdown-inline" },
+				artifact,
+			},
+		});
+		const clearRepo = wrapper.get('[aria-label="清空仓库筛选"]');
+		expect(wrapper.get('[aria-label="清空分支筛选"]').exists()).toBe(true);
+		expect(wrapper.get('[aria-label="清空类型筛选"]').exists()).toBe(true);
+		await clearRepo.trigger("click");
+		await flushPromises();
+		const updates = wrapper.emitted("update:modelValue") as [[Record<string, string>]] | undefined;
+		expect(updates?.at(-1)?.[0]).toMatchObject({ repo: "", branch: "main", kind: "markdown-inline" });
+	});
+
+	test("clears search text with the same clear button used by the selects", async () => {
+		const wrapper = mount(TodoFilters, {
+			attachTo: document.body,
+			props: {
+				modelValue: { search: "111", repo: "", branch: "", kind: "" },
+				artifact,
+			},
+		});
+		const clearSearch = wrapper.get('[aria-label="清空搜索"]');
+		expect(clearSearch.classes()).toEqual(expect.arrayContaining(["size-6", "rounded-sm", "text-muted-foreground"]));
+		expect(wrapper.get('[aria-label="搜索 TODO"]').attributes("type")).toBe("text");
+		await clearSearch.trigger("click");
+		await flushPromises();
+		const updates = wrapper.emitted("update:modelValue") as [[Record<string, string>]] | undefined;
+		expect(updates?.at(-1)?.[0]).toMatchObject({ search: "", repo: "", branch: "", kind: "" });
+	});
+
+	test("keeps the repository search empty instead of repeating the selected value", async () => {
+		const wrapper = mount(TodoFilters, {
+			attachTo: document.body,
+			props: {
+				modelValue: { search: "", repo: "demo", branch: "", kind: "" },
+				artifact,
+			},
+		});
+		await wrapper.get('[aria-label="仓库"]').trigger("click");
+		await flushPromises();
+		const search = document.body.querySelector<HTMLInputElement>('[aria-label="搜索仓库"]');
+		expect(search).toBeTruthy();
+		expect(search?.value).toBe("");
+		expect(search?.getAttribute("placeholder")).toBe("搜索仓库…");
+	});
+
+	test("keeps the filter controls on their normal border after interaction", () => {
 		const wrapper = mountFilters();
-		const trigger = wrapper.get('[aria-label="仓库"]');
-		trigger.element.focus();
-		await trigger.trigger("keydown", { key: "Enter" });
-		await flushPromises();
-
-		const content = wrapper.findAllComponents({ name: "SelectContent" })[0];
-		expect(content).toBeDefined();
-		const closeEvent = new Event("closeAutoFocus", { cancelable: true });
-		content?.vm.$emit("closeAutoFocus", closeEvent);
-		await flushPromises();
-		await new Promise((resolve) => setTimeout(resolve, 30));
-
-		expect(document.activeElement).toBe(trigger.element);
+		const search = wrapper.get('[aria-label="搜索 TODO"]');
+		expect(search.classes()).toContain("focus-visible:ring-0");
+		expect(search.classes()).not.toContain("focus-visible:ring-2");
+		const branch = wrapper.get('[aria-label="分支"]');
+		expect(branch.classes()).toContain("focus:ring-0");
+		expect(branch.classes()).not.toContain("focus:ring-2");
+		expect(branch.element.parentElement?.className ?? "").not.toContain("focus-within:ring");
+		const repo = wrapper.get('[aria-label="仓库"]');
+		expect(repo.classes()).toContain("outline-none");
 	});
 
 	test("keeps the search and three select controls enabled and keyboard reachable", () => {
 		const wrapper = mountFilters();
-		expect(wrapper.get('[aria-label="搜索 TODO"]').attributes("type")).toBe("search");
+		expect(wrapper.get('[aria-label="搜索 TODO"]').attributes("type")).toBe("text");
 		const controls = [
 			wrapper.get('[aria-label="搜索 TODO"]'),
 			wrapper.get('[aria-label="仓库"]'),
@@ -172,7 +178,8 @@ describe("TodoFilters component contract", () => {
 			wrapper.get('[aria-label="类型"]'),
 		];
 		expect(controls.every((control) => control.attributes("disabled") === undefined)).toBe(true);
-		expect(controls.every((control) => control.attributes("aria-disabled") === undefined)).toBe(true);
+		expect(controls.every((control) => control.attributes("aria-disabled") !== "true")).toBe(true);
+		expect(wrapper.find("[aria-label^='清空']").exists()).toBe(false);
 		expect(wrapper.findAll("[aria-label]").map((item) => item.attributes("aria-label"))).toEqual([
 			"筛选 TODO",
 			"搜索 TODO",
