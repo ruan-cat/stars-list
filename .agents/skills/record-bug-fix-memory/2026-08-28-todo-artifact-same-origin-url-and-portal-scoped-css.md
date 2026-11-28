@@ -34,4 +34,4 @@
 
 - 涉及浏览器网络请求的验证必须用真实浏览器（CDP/无头 Chrome），不能只凭 curl。
 - VitePress 站点内请求仓库自有静态资源时，一律走同源 `BASE_URL` 路径，禁止在生产代码里直连 `raw.githubusercontent.com`。
-- Reka UI（shadcn-vue）经 Portal 渲染的弹层样式必须用 `:global()`，写完要在真实浏览器里 `getComputedStyle` 确认生效。
+- Reka UI（shadcn-vue）经 Portal 渲染的弹层样式必须用 `:global()`，写完要在真实浏览器里 `getComputedStyle` 确认生效。2026-11-28 起仓库弹层视口类名是 `todo-repo-combobox__viewport`，分支和类型仍走 Select 的 viewport；高度限制要分别量到这两个弹层。

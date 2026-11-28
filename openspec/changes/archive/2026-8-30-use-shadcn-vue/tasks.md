@@ -1,5 +1,7 @@
 # Tasks
 
+> 本任务单属于已归档变更 `2026-8-30-use-shadcn-vue`。任务 3.1 里「用 Select 替换仓库下拉」是当时的做法。2026-11-28 起仓库使用 Combobox，标准见 `docs/superpowers/specs/2026-08-26-github-todo-vitepress-ui-design.md` 第 8 节。
+
 > 唯一任务源。证据文件统一放 `evidence/`（本 tasks.md 指定的证据目录），过程文档按 `YYYY-MM-DD-*.md` 放 `notes/` 子目录。
 
 ## 1. 验收基线（已完成）

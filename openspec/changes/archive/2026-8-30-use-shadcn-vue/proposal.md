@@ -1,3 +1,5 @@
+> **2026-11-28：** 本提案已归档。筛选控件的现行标准见 `docs/superpowers/specs/2026-08-26-github-todo-vitepress-ui-design.md` 第 8 节。仓库不再和分支、类型共用同一个 Select。
+
 ## Why
 
 TodoDashboard 的 UI 组件（Select/Button/Input/Resizable 等）是在 2026-08-26 工件中按"shadcn-vue/Reka UI primitives"的模糊表述**手写**的 reka-ui 包装层，缺少 shadcn-vue 官方组件经过实战检验的样式与动画模式。该路径已连续引发两起生产事故（Portal 内 scoped 样式静默失效、Presence 误等 animationend 导致弹层残留遮挡全页交互）。用户于 2026-08-30 明确纠偏：废弃手写 Reka UI 方案，迁移到正规的 shadcn-vue + tailwindcss 标准方案，并要求 tailwindcss 兼容识别 Teek 主题变量体系。

@@ -1,5 +1,7 @@
 # agent-findings
 
+> 本文件是归档变更里的发现记录。F1、F2 的 Portal 动画和样式约束仍然有效，同时适用于仓库 Combobox 和分支/类型 Select。筛选控件选型以 2026-11-28 的设计规格第 8 节为准，不要按本文件里的 Select 修复记录把仓库改回 Select。
+
 ## F1 [active] Reka Portal 弹层禁止 enter-only 动画
 
 Reka Presence 关闭时按计算样式 `animationName` 决定是否等待 `animationend`；enter-only 动画（只在 `[data-state=open]` 声明）在关闭时可能残留弹层并附带 `disableOutsidePointerEvents` 拦截全页。证据：`.agents/skills/record-bug-fix-memory/2026-08-29-select-presence-animation-leftover.md`。动作：重构中弹层动画成对（open+closed）或不用（design.md D6），回归必测三种关闭路径的 DOM 卸载。

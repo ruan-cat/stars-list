@@ -30,7 +30,7 @@
 
 ## 6. 后续约束
 
-- 给 Reka/Radix 系 Portal 弹层写样式前，先确认它有没有 Presence 类卸载机制；有则禁止声明 animation/transition，除非同时提供成对的 enter/leave 动画。
+- 给 Reka/Radix 系 Portal 弹层写样式前，先确认它有没有 Presence 类卸载机制；有则禁止声明 animation/transition，除非同时提供成对的 enter/leave 动画。仓库 Combobox 弹层同样适用。文中「10wms ✕」是已选中状态；清空按钮只在有值时出现。
 - 弹层类组件的回归断言用"DOM 是否卸载 + computed display/visibility + 截图"，不用组件内部状态。
 - 修复视觉回归时先审自己最近一个 commit 的 diff，再考虑框架源码。
 - 自动化点击验证与用户手动操作不要共用同一个浏览器窗口。

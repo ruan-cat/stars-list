@@ -1,5 +1,7 @@
 # 2026-08-26 GitHub TODO Explorer UI 连续回归
 
+> 2026-11-28 起，本文第 4 节「三个筛选都用 Select、固定箭头槽」不再作为现行实现。仓库改为 Combobox，清空按钮只在已选中时出现。现行标准见 `docs/superpowers/specs/2026-08-26-github-todo-vitepress-ui-design.md` 第 8 节，以及 `2026-11-28-todo-filter-combobox-clear.md`。空字符串不能当选项值、清空按钮必须在箭头左侧、Portal 弹层必须真正挂出去，这三条仍然有效。
+
 ## 1. 问题现象
 
 - TODO 页面最初使用了原生控件和字符箭头，未真正落实已确认的 shadcn-vue/Reka UI 方案。
@@ -27,7 +29,7 @@
 - 以本地 primitives 为边界：Reka UI Splitter/Select/Primitive，加本地 Iconify/Lucide 图标组件；不在业务组件里重复实现库行为。
 - Tree 竖线改为 `.todo-tree__children::before` 绝对定位；递归缩进由明确的 `.todo-tree__children` padding 提供，互不耦合。
 - Tree 行补齐 hover/selected/focus、固定数字轨道、展开 Transition 和 reduced-motion。
-- Select 使用 `SelectPortal`、`position="popper"`、`SelectIcon`、固定箭头槽、open 动画和 `__all__` 哨兵值；已选值显示独立清空按钮，顺序为“文字 → × → Chevron”。
+- 当时的 Select 使用 `SelectPortal`、`position="popper"`、`SelectIcon` 和 `__all__` 哨兵值；已选值显示独立清空按钮，顺序为「文字 → × → Chevron」。固定箭头槽会在未选中时留下空位，2026-11-28 已改为只在有值时渲染清空按钮。仓库筛选后来改为 Combobox，不再把三个维度都留在 Select 上。
 - 样式迁移到各 Vue `<style scoped>`，全局 `style.css` 仅保留主题级规则；递归组件的宽度/缩进规则在组件内显式维护。
 - 补齐 `tsconfig.json`、本地 artifact fallback 与 fixture artifact，使本地 dev 不依赖远端 404。
 
@@ -42,7 +44,7 @@
 ## 6. 后续约束
 
 - 实现前把 spec/plan 的每个交互写成浏览器验收矩阵：hover、focus、展开/收起、选择、清空、Portal 定位、动画、键盘和移动端。
-- 组件库接入必须验证完整组合契约，不以依赖安装或静态 class 代替：Select 至少检查 Trigger/Icon/Portal/Popper/Item/reset；Resizable 至少检查 Group/Panel/Handle/aria/min。
+- 组件库接入必须验证完整组合契约，不以依赖安装或静态 class 代替。分支和类型的 Select 至少检查 Trigger、Portal、Popper、Item 和清空；仓库 Combobox 还要检查弹层搜索框为空、清空按钮只在已选中时出现。Resizable 至少检查 Group、Panel、Handle、aria 和最小宽度。
 - 递归组件的样式必须明确区分“布局缩进”和“装饰轨道”：装饰线绝不使用会改变盒模型的 border/padding/margin。
 - 全局 CSS 只放主题 token；业务规则放组件 scoped，且迁移后立即用 fresh Chrome 对比布局坐标。
 - 任何“完成/修复”声明都要绑定 fresh dev 或 fresh build 证据；单元测试通过不代表视觉交互通过。

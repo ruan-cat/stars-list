@@ -5,7 +5,7 @@
 - 报告工具：Codex 主代理、PowerShell、OpenSpec CLI、agent-browser 0.35.0
 - AI 模型：GPT-5.6 Terra（按本轮任务执行配置；运行时未提供更细的模型身份字段）
 - 独立复核：Codex 子代理 `gate37_reviewer`（只读复核，未启动浏览器）
-- 报告范围：`openspec/changes/2026-8-30-use-shadcn-vue` 的验收设计、浏览器执行过程、证据链和当前收尾状态
+- 报告范围：`openspec/changes/2026-8-30-use-shadcn-vue` 的验收设计、浏览器执行过程、证据链和当前收尾状态。该目录后来归档到 `openspec/changes/archive/2026-8-30-use-shadcn-vue/`。筛选控件的现行标准见 `docs/superpowers/specs/2026-08-26-github-todo-vitepress-ui-design.md` 第 8 节，本文不规定仓库、分支、类型用哪一个组件。
 
 ## 0. 摘要
 

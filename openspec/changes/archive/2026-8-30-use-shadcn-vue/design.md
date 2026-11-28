@@ -55,13 +55,13 @@ Preflight（CSS reset）会破坏 VitePress 既有文档样式。策略：`tw.cs
 
 **D4. 组件替换清单与映射。**
 
-| 现有手写组件         | 替换为                                                        | 说明                                                                                                  |
-| -------------------- | ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| `ui/Select.vue`      | shadcn-vue `Select`（CLI 生成）                               | 增加可见性图标 slot 与常驻滚动条定制；**禁止 enter-only 动画**（成对 open/close 动画或无动画，见 D6） |
-| `ui/Button.vue`      | shadcn-vue `Button`（CLI 生成）                               | 变体映射 default/ghost                                                                                |
-| `ui/Input.vue`       | shadcn-vue `Input`（CLI 生成）                                | —                                                                                                     |
-| `ui/Resizable*.vue`  | shadcn-vue `Resizable`（CLI 生成，底层同为 reka-ui Splitter） | 保持 `auto-save-id` 行为                                                                              |
-| `Todo*.vue` 业务组件 | 保留逻辑，视觉层改 Tailwind 工具类                            | `TodoNodeIcon`、`@iconify-icons/*` 依赖不变                                                           |
+|     现有手写组件     |                            替换为                             |                                                                说明                                                                 |
+| :------------------: | :-----------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------: |
+|   `ui/Select.vue`    |                shadcn-vue `Select`（CLI 生成）                | 2026-08-30 当时三个筛选都走 Select。2026-11-28 起只保留给分支和类型；仓库改为 `TodoRepoCombobox.vue`。禁止 enter-only 动画（见 D6） |
+|   `ui/Button.vue`    |                shadcn-vue `Button`（CLI 生成）                |                                                       变体映射 default/ghost                                                        |
+|    `ui/Input.vue`    |                shadcn-vue `Input`（CLI 生成）                 |                                                                  —                                                                  |
+| `ui/Resizable*.vue`  | shadcn-vue `Resizable`（CLI 生成，底层同为 reka-ui Splitter） |                                                      保持 `auto-save-id` 行为                                                       |
+| `Todo*.vue` 业务组件 |              保留逻辑，视觉层改 Tailwind 工具类               |                                             `TodoNodeIcon`、`@iconify-icons/*` 依赖不变                                             |
 
 **D5. 样式写法约束。**
 重构后的组件使用 Tailwind 工具类 + shadcn 语义令牌（`bg-background`、`text-foreground`、`border-border` 等），禁止再出现组件级 `<style scoped>` 大块（交互态复杂时允许少量 `:deep()` 微调）。**颜色一律经语义令牌**，不允许硬编码色值——保证亮暗主题自动跟随。

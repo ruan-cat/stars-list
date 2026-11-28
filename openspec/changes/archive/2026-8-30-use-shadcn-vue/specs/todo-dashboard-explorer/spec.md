@@ -1,6 +1,8 @@
 # todo-dashboard-explorer Specification（增量）
 
-> 本文件是 change `2026-8-30-use-shadcn-vue` 的 spec 增量。所有需求以 2026-08-30 采集的现状为验收基线（证据：`evidence/01~08-*.png` 与本文引用的量化指标）。重构后的实现 SHALL 逐条满足，不允许丢失任何既有功能或视觉效果。
+> **2026-11-28 覆盖声明：** 本归档描述 2026-08-30 那次迁移的验收基线。其中「仓库、分支、类型共用同一个 Select，弹层直接列出全部仓库」已被现行标准替换。现行标准是：仓库用 `TodoRepoCombobox.vue`，分支和类型用 `ui/Select.vue`；清空按钮只在已选中时出现；仓库搜索框在弹层内且不回填已选仓库名。见 `docs/superpowers/specs/2026-08-26-github-todo-vitepress-ui-design.md` 第 8 节。下面的场景保留作历史验收记录，筛选控件选型不再按这些场景回改。
+
+> 本文件是 change `2026-8-30-use-shadcn-vue` 的 spec 增量。所有需求以 2026-08-30 采集的现状为验收基线（证据：`evidence/01~08-*.png` 与本文引用的量化指标）。重构后的实现 SHALL 逐条满足，不允许丢失任何既有功能或视觉效果。筛选控件的「不丢失」指保留搜索、选择、清空和计数联动，不指三个维度必须继续共用 Select。
 
 ## ADDED Requirements
 
