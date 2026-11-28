@@ -326,6 +326,8 @@ export function successResponse<T>(data: T, message: string = "操作成功") {
 1. vue 组件命名风格，使用短横杠的命名风格，而不是大驼峰命名。
 2. 先 `<script setup lang="ts">`、然后 `<template>`、最后是 `<style scoped>` 。
 3. 每个 vue 组件的最前面，提供少量的 html 注释，说明本组件是做什么的。
+4. 业务 Vue 组件不要直接从 `reka-ui` 引入组件再自己拼交互。下拉、弹层、按钮这类控件，用 `components.json` 对应的 shadcn-vue CLI 生成到 `docs/.vitepress/theme/components/ui/`，业务组件只组合这些 `ui/*` 组件。`reka-ui` 留在 CLI 生成的 `ui/*` 文件里面。业务文件可以做类型导入，例如 `AcceptableValue`，不要从 `reka-ui` 引入 `ComboboxRoot`、`ComboboxInput`、`ComboboxContent` 这类组件自己写样式。
+5. 仓库筛选按这一条执行：`TodoRepoCombobox.vue` 组合 `ui/combobox` 和 `ui/button`。清空按钮、搜索框不回填已选值、空字符串哨兵，以 `docs/superpowers/specs/2026-08-26-github-todo-vitepress-ui-design.md` 第 8 节为准。事故记录见 `.agents/skills/record-bug-fix-memory/2026-11-29-do-not-hand-assemble-reka-ui.md`。
 
 ### 6. jsdoc 注释的 `@example` 标签不要写冗长复杂的例子
 

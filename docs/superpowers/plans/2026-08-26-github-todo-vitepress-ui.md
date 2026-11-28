@@ -3,7 +3,9 @@
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans or superpowers:subagent-driven-development to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 > [!WARNING]
-> **2026-08-30 纠偏声明（覆盖本文的 Tech Stack 组件部分）：** 本文 Tech Stack 中的"shadcn-vue/Reka UI"按"手写 reka-ui primitives + scoped CSS"执行，该路线已作废并判定为错误（连续两起生产事故：Portal scoped 样式失效、Presence 弹层残留）。组件层现行方案为 shadcn-vue + tailwindcss 标准体系，见 `openspec/changes/2026-8-30-use-shadcn-vue/`（proposal/design/specs/tasks）。本文的 Vue Query 数据层、tree model 与验收流程仍然有效。
+> **2026-08-30 纠偏声明（覆盖本文的 Tech Stack 组件部分）：** 本文 Tech Stack 中的「shadcn-vue/Reka UI」按「手写 reka-ui primitives + scoped CSS」执行，该路线已作废。组件层使用 shadcn-vue + Tailwind。该次变更已归档在 `openspec/changes/archive/2026-8-30-use-shadcn-vue/`，其中「三个筛选共用同一个 Select」只描述当时的验收基线。
+>
+> **2026-11-28 筛选控件标准（覆盖本文和归档 spec 里的筛选选型）：** 仓库用 `TodoRepoCombobox.vue` 组合 `ui/combobox`，分支和类型用 `ui/Select.vue`。清空按钮只在已选中时出现，顺序是文字、清空按钮、箭头。仓库搜索框在弹层内，并且不回填已选仓库名。全文见 `docs/superpowers/specs/2026-08-26-github-todo-vitepress-ui-design.md` 第 8 节。本文的 Vue Query 数据层、tree model 与验收流程仍然有效。
 
 **Goal:** 在 VitePress 内交付一个采用 A「Explorer 密集型」布局的 GitHub TODO 浏览页面，使用 Vue Query 读取、缓存和刷新公开 artifact。
 
@@ -13,9 +15,9 @@
 
 ## 当前阶段（2026-08-26）
 
-- UI 实现阶段：基本完成（Tree、Inspector、Iconify、Resizable、Select、清空入口、页面插件排除）。
+- UI 实现阶段：基本完成（Tree、Inspector、Iconify、Resizable、筛选控件、清空入口、页面插件排除）。筛选控件的现行选型见文首 2026-11-28 声明，不再把仓库、分支、类型都做成 Select。
 - 当前进入：功能检查阶段。
-- 已有 Codex Chrome 证据：刷新按钮可执行、Select 可打开/选择/清空、Resizable 可拖拽且受最小宽度约束、artifact 本地读取成功。
+- 已有 Codex Chrome 证据：刷新按钮可执行、筛选可打开/选择/清空、Resizable 可拖拽且受最小宽度约束、artifact 本地读取成功。
 - 尚待完成：跨筛选组合回归、localStorage 恢复、取消/失败降级、移动端与亮暗主题完整检查。
 
 ## Global Constraints
@@ -150,7 +152,7 @@
 **目标：** 在 UI 基本稳定后，验证用户可执行的完整交互链路，不把静态渲染或单元测试当成功能完成。
 
 - [x] Step 1: 用 Codex Chrome 点击“刷新快照”，确认按钮 enabled、请求执行后恢复可用，状态保持 `10 可见 TODO / complete`。
-- [x] Step 2: 验证仓库/分支/类型下拉可打开、可选择、可清空；已验证类型选择后清空按钮恢复 placeholder。
+- [x] Step 2: 验证仓库/分支/类型可打开、可选择、可清空；已验证类型选择后清空按钮恢复 placeholder。2026-11-28 起，仓库清空和弹层内搜索按设计规格第 8 节验收。
 - [x] Step 3: 验证左右 Resizable handle 的 separator/aria 属性、拖拽改变宽度和最小宽度约束。
 - [ ] Step 4: 验证搜索、仓库、分支、kind 组合筛选及无结果空态，确认结果计数和详情同步。
 - [ ] Step 5: 验证 localStorage 恢复、刷新取消、HTTP 404/非法 schema/延迟响应下的旧快照降级。

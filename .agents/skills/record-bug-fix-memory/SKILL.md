@@ -196,11 +196,23 @@ metadata:
 > 此章节在初始化时为空。随着项目中实际的 bug 修复经验积累，按照第 2.4 节的格式逐步补充摘要索引。
 > 详细案例内容写入同目录下的独立 md 文件，不要写在这里。
 
+### 业务组件不要直接拼 reka-ui（2026-11-29）
+
+- 详细案例：`2026-11-29-do-not-hand-assemble-reka-ui.md`
+- 适用场景：新增或修改 Vue 交互控件，尤其是下拉、弹层、按钮，或者看到业务文件从 `reka-ui` 引入组件时。
+- 关键约束：业务组件只组合 CLI 生成的 `ui/*`。`reka-ui` 留在这些生成文件内部。仓库筛选的现行文件是 `TodoRepoCombobox.vue`。纪律写在 `AGENTS.md` 的「vue 组件编写规则」。
+
+### TODO 筛选改为仓库 Combobox，并保留按需清空（2026-11-28）
+
+- 详细案例：`2026-11-28-todo-filter-combobox-clear.md`
+- 适用场景：改 `/todos.html` 的仓库、分支、类型筛选，或阅读 2026-08-26、2026-08-30 的 Select 文档时。
+- 关键约束：仓库用 Combobox，分支和类型用 Select；清空按钮只在已选中时出现；仓库搜索框在弹层内且不回填已选值。现行规格是 `docs/superpowers/specs/2026-08-26-github-todo-vitepress-ui-design.md` 第 8 节。
+
 ### GitHub TODO Explorer UI 连续回归（2026-08-26）
 
 - 详细案例：`2026-08-26-todo-explorer-ui-regressions.md`
 - 适用场景：VitePress/Vue 递归 Tree、shadcn-vue/Reka UI 控件和 Iconify 视觉交互迭代。
-- 关键约束：组件契约、递归 scoped CSS、盒模型装饰线和 fresh Chrome 验收必须同时闭环，不能用构建/单测替代视觉证据。
+- 关键约束：组件契约、递归 scoped CSS、盒模型装饰线和 fresh Chrome 验收必须同时闭环，不能用构建/单测替代视觉证据。文中「三个筛选都用 Select」已被 2026-11-28 案例覆盖。
 
 ### TanStack Query SSR GC 定时器阻塞 VitePress 构建退出（2026-08-27）
 
