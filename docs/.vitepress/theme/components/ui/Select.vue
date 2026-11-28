@@ -1,141 +1,60 @@
 <script setup lang="ts">
-import { computed, nextTick, onBeforeUnmount, onMounted, ref } from "vue";
-import { X } from "lucide-vue-next";
-import { Icon, type IconifyIcon } from "@iconify/vue";
+import { computed } from "vue";
+import { ChevronDown, X } from "lucide-vue-next";
 import { Select, SelectContent, SelectGroup, SelectItem, SelectTrigger, SelectValue } from "./select";
-export interface SelectOptionIcon {
-	icon: IconifyIcon;
-	color?: string;
-}
+
 const props = defineProps<{
 	modelValue: string;
 	options: string[];
 	placeholder: string;
 	ariaLabel: string;
-	optionIcons?: Record<string, SelectOptionIcon>;
 }>();
 const emit = defineEmits<{ change: [string] }>();
+
+/** 空字符串不能作为 SelectItem 的值，用哨兵表示「全部」。 */
 const ALL_VALUE = "__all__";
-const selectedValue = computed(() => props.modelValue || ALL_VALUE);
+const selectedValue = computed(() => props.modelValue || undefined);
 const optionValues = computed(() => props.options.filter(Boolean));
-const selectedIcon = computed(() => (props.modelValue ? props.optionIcons?.[props.modelValue] : undefined));
-const triggerRef = ref<{ $el?: HTMLElement } | null>(null);
-let focusRestoreTimer: ReturnType<typeof setTimeout> | undefined;
-let focusRestoreScheduled = false;
+
+/** 选中「全部」时把筛选值交回空字符串。 */
 function update(value: string) {
 	emit("change", value === ALL_VALUE ? "" : value);
 }
-function restoreTriggerFocus() {
-	const candidate = triggerRef.value?.$el;
-	const element =
-		candidate && typeof candidate.focus === "function"
-			? candidate
-			: typeof document !== "undefined"
-				? Array.from(document.querySelectorAll<HTMLElement>('[role="combobox"]')).find(
-						(item) => item.getAttribute("aria-label") === props.ariaLabel,
-					)
-				: undefined;
-	if (element && typeof element.focus === "function") element.focus();
-}
-function handleOpenChange(open: boolean) {
-	if (!open) scheduleTriggerFocus();
-}
-function scheduleTriggerFocus() {
-	if (focusRestoreScheduled) return;
-	focusRestoreScheduled = true;
-	clearTimeout(focusRestoreTimer);
-	nextTick(() => {
-		const restore = () => {
-			focusRestoreScheduled = false;
-			restoreTriggerFocus();
-			focusRestoreTimer = setTimeout(restoreTriggerFocus, 0);
-		};
-		if (typeof window === "undefined" || typeof window.requestAnimationFrame !== "function") {
-			restore();
-			return;
-		}
-		window.requestAnimationFrame(() => window.requestAnimationFrame(restore));
-	});
-}
-function handleCloseFocus() {
-	scheduleTriggerFocus();
-}
-function handleCloseAutoFocus(event: Event) {
-	event.preventDefault();
-	scheduleTriggerFocus();
-}
-function handleDocumentKeydown(event: KeyboardEvent) {
-	if (event.key !== "Escape") return;
-	const trigger =
-		triggerRef.value?.$el ??
-		(typeof document !== "undefined"
-			? Array.from(document.querySelectorAll<HTMLElement>('[role="combobox"]')).find(
-					(item) => item.getAttribute("aria-label") === props.ariaLabel,
-				)
-			: undefined);
-	const contentId = trigger?.getAttribute("aria-controls");
-	if (!contentId || typeof document === "undefined") return;
-	const content = document.getElementById(contentId);
-	if (content?.getAttribute("data-state") === "open") scheduleTriggerFocus();
-}
-onMounted(() => window.addEventListener("keydown", handleDocumentKeydown, true));
-onBeforeUnmount(() => {
-	window.removeEventListener("keydown", handleDocumentKeydown, true);
-	clearTimeout(focusRestoreTimer);
-});
 </script>
+
 <template>
-	<div class="relative min-w-0 w-full">
-		<Select :model-value="selectedValue" @update:model-value="update" @update:open="handleOpenChange"
-			><SelectTrigger
-				ref="triggerRef"
-				class="relative flex w-full items-center gap-2 rounded-md border border-border bg-muted px-3 py-2.5 pr-14 text-left text-foreground data-[state=open]:text-primary"
+	<Select :model-value="selectedValue" @update:model-value="update">
+		<div
+			class="grid h-10 w-full grid-cols-[minmax(0,1fr)_auto_auto] items-center rounded-md border border-input bg-background"
+		>
+			<SelectTrigger
+				class="col-span-3 col-start-1 row-start-1 h-10 w-full border-0 bg-transparent px-3 shadow-none focus:ring-0 focus:ring-offset-0 [&>svg]:hidden"
+				:class="modelValue ? 'pr-14' : 'pr-8'"
 				:aria-label="ariaLabel"
-				><Icon
-					v-if="selectedIcon"
-					class="size-[15px] shrink-0"
-					:icon="selectedIcon.icon"
-					:style="selectedIcon.color ? { color: selectedIcon.color } : undefined"
-					width="15"
-					height="15"
-					aria-hidden="true" /><SelectValue :placeholder="placeholder" /></SelectTrigger
-			><button
+			>
+				<SelectValue :placeholder="placeholder" />
+			</SelectTrigger>
+			<button
 				v-if="modelValue"
-				class="absolute right-7 top-1/2 inline-flex size-[1.35rem] -translate-y-1/2 items-center justify-center rounded border-0 bg-transparent text-muted-foreground hover:bg-accent hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+				class="z-10 col-start-2 row-start-1 inline-flex size-6 items-center justify-center rounded-sm text-muted-foreground hover:bg-accent hover:text-foreground"
 				type="button"
 				:aria-label="`清空${ariaLabel}筛选`"
 				@pointerdown.stop.prevent
 				@click.stop="update(ALL_VALUE)"
 			>
-				<X :size="13" aria-hidden="true" /></button
-			><SelectContent
-				class="ui-select__content"
-				position="popper"
-				align="start"
-				:side-offset="4"
-				@close-auto-focus="handleCloseAutoFocus"
-				@pointer-down-outside="handleCloseFocus"
-				@interact-outside="handleCloseFocus"
-				><SelectGroup
-					><SelectItem :value="ALL_VALUE">{{ placeholder }}</SelectItem
-					><SelectItem v-for="option in optionValues" :key="option" :value="option"
-						><span class="flex min-w-0 items-center gap-2"
-							><Icon
-								v-if="optionIcons?.[option]"
-								class="size-[15px] shrink-0"
-								:icon="optionIcons[option].icon"
-								:style="optionIcons[option].color ? { color: optionIcons[option].color } : undefined"
-								width="15"
-								height="15"
-								aria-hidden="true"
-							/>{{ option }}</span
-						></SelectItem
-					></SelectGroup
-				></SelectContent
-			></Select
-		>
-	</div>
+				<X class="size-3.5" aria-hidden="true" />
+			</button>
+			<ChevronDown class="pointer-events-none col-start-3 row-start-1 mr-3 size-4 opacity-50" aria-hidden="true" />
+		</div>
+		<SelectContent class="ui-select__content" position="popper" align="start" :side-offset="4">
+			<SelectGroup>
+				<SelectItem :value="ALL_VALUE">{{ placeholder }}</SelectItem>
+				<SelectItem v-for="option in optionValues" :key="option" :value="option">{{ option }}</SelectItem>
+			</SelectGroup>
+		</SelectContent>
+	</Select>
 </template>
+
 <style>
 .ui-select__content {
 	min-width: var(--reka-select-trigger-width);
