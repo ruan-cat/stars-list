@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"owner": "ruan-cat",
-	"generatedAt": "2026-12-10T15:23:32.147Z",
+	"generatedAt": "2026-12-11T16:24:39.375Z",
 	"source": "github-api",
 	"manifestStale": false,
 	"repositories": [
@@ -603,6 +603,15 @@
 			"fullName": "ruan-cat/RuanZhongNan",
 			"visibility": "public",
 			"fork": false,
+			"archived": false,
+			"selectedBranch": null,
+			"lastKnownCommitSha": null,
+			"lastFetchedAt": null
+		},
+		{
+			"fullName": "ruan-cat/rulesync",
+			"visibility": "public",
+			"fork": true,
 			"archived": false,
 			"selectedBranch": null,
 			"lastKnownCommitSha": null,
