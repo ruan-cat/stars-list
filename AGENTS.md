@@ -4,7 +4,7 @@ VitePress 站点展示按仓库主题分类的 GitHub stars 和 TODO。[站点�
 
 ## 开发与发布
 
-- 使用 Node.js ≥ 22.14.0 和 pnpm。`pnpm docs:dev` 启动，`pnpm docs:build` 本地构建，`pnpm docs:preview` 预览，`pnpm build` 或 `pnpm docs:build-in-github-page` 按 `/stars-list/` 构建 GitHub Pages。`pnpm format` 格式化，`pnpm up-taze` 更新依赖。
+- 使用 Node.js ≥ 24.24.0 和 pnpm。`pnpm docs:dev` 启动，`pnpm docs:build` 本地构建，`pnpm docs:preview` 预览，`pnpm build` 或 `pnpm docs:build-in-github-page` 按 `/stars-list/` 构建 GitHub Pages。`pnpm format` 格式化，`pnpm up-taze` 更新依赖。
 - 编辑首页改 [README.md](README.md)。`docs/index.md` 和 `docs/topics/*.md` 都是派生文件，禁止手改。仅生成按主题分类的 stars。本地刷新派生文档显式设置 `GENERATE_DERIVED_DOCS=true`，GitHub Actions 自动生成。
 - `pnpm git:fetch` 获取并清理远端分支，`pnpm git:main-2-dev` 把 `dev` rebase 到 `main`，`pnpm git:dev-2-main` 把 `main` rebase 到 `dev` 并推送。执行带推送的命令或手动部署前确认授权。
 - [Pages 部署](.github/workflows/deploy-github-page.yml)仅由推送 `main` 或手动触发。[更新 stars](.github/workflows/schedules.yml) 每天 UTC 00:30，[扫描 TODO](.github/workflows/get-todo.yml) 每天 UTC 01:15。定时任务写回默认分支，由这些提交触发部署。
