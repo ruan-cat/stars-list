@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"owner": "ruan-cat",
-	"generatedAt": "2026-12-15T20:20:11.807Z",
+	"generatedAt": "2026-12-16T12:25:18.510Z",
 	"source": "github-api",
 	"manifestStale": false,
 	"repositories": [
@@ -431,7 +431,7 @@
 		{
 			"fullName": "ruan-cat/magpie-mCloud",
 			"visibility": "public",
-			"fork": true,
+			"fork": false,
 			"archived": false,
 			"selectedBranch": null,
 			"lastKnownCommitSha": null,
