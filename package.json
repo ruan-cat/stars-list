@@ -34,7 +34,7 @@
 	},
 	"devDependencies": {
 		"@prettier/plugin-oxc": "^0.1.4",
-		"@ruan-cat/commitlint-config": "^4.11.1",
+		"@ruan-cat/commitlint-config": "5.2.0",
 		"@ruan-cat/taze-config": "^1.1.1",
 		"@ruan-cat/vitepress-preset-config": "^3.2.1",
 		"@tailwindcss/vite": "^4.3.3",
