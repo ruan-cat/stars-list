@@ -72,7 +72,8 @@ if (defaultMarkdownConfig) {
 				if (env?.relativePath === "todos.md") {
 					return html.replace(/<CopyOrDownloadAsMarkdownButtons\s*\/>/g, "");
 				}
-				if (env?.relativePath === "prompts/index.md") return escapeVueInterpolations(html);
+				if (env?.relativePath === "prompts/index.md" || env?.relativePath?.startsWith("incidents/"))
+					return escapeVueInterpolations(html);
 				return html;
 			};
 		},
