@@ -1,26 +1,29 @@
 {
 	"name": "@ruan-cat-docs/stars-list",
-	"private": true,
-	"type": "module",
 	"version": "0.0.0",
-	"packageManager": "pnpm@12.4.1",
-	"engines": {
-		"node": ">=24.24.0"
-	},
+	"private": true,
+	"description": "阮喵喵的github star列表，是一个基于工作流自动更新的文档项目。",
+	"keywords": [
+		"github",
+		"list",
+		"ruan-cat",
+		"stars"
+	],
+	"homepage": "https://ruan-cat.github.io/stars-list",
+	"license": "MIT",
 	"author": {
 		"name": "ruan-cat",
 		"email": "1219043956@qq.com",
 		"url": "https://github.com/ruan-cat"
 	},
-	"description": "阮喵喵的github star列表，是一个基于工作流自动更新的文档项目。",
-	"homepage": "https://ruan-cat.github.io/stars-list",
+	"type": "module",
 	"main": "index.js",
 	"scripts": {
 		"git:fetch": "git fetch -p",
 		"git:dev-2-main": "git rebase dev main && git push --follow-tags",
 		"git:main-2-dev": "git rebase main dev",
 		"up-taze": "pnpm up @ruan-cat/taze-config -L && npx taze -r",
-		"format": "prettier --experimental-cli --write --no-parallel '**/*.{js,jsx,ts,tsx,mts,json,css,scss,md,yml,yaml,html}'",
+		"format": "rumdl fmt --no-cache . && oxfmt --write .",
 		"prepare": "simple-git-hooks",
 		"docs:dev": "vitepress dev docs",
 		"docs:build": "vitepress build docs",
@@ -32,8 +35,18 @@
 		"todo:test": "tsx --test scripts/get-todo/*.test.ts",
 		"test:components": "vitest --config vitest.config.ts run"
 	},
+	"dependencies": {
+		"@iconify-icons/mdi": "^2.0.0",
+		"@iconify-icons/vscode-icons": "^2.0.2",
+		"@iconify/vue": "^5.0.1",
+		"@lucide/vue": "^1.38.0",
+		"@vueuse/core": "^14.4.0",
+		"citty": "^0.2.2",
+		"consola": "^3.4.2",
+		"degit": "^3.8.0",
+		"ofetch": "^1.5.1"
+	},
 	"devDependencies": {
-		"@prettier/plugin-oxc": "^0.1.4",
 		"@ruan-cat/commitlint-config": "5.2.1",
 		"@ruan-cat/taze-config": "^1.1.1",
 		"@ruan-cat/vitepress-preset-config": "^3.2.1",
@@ -52,9 +65,9 @@
 		"happy-dom": "^20.12.0",
 		"lint-staged": "^16.4.0",
 		"lucide-vue-next": "^1.0.0",
-		"prettier": "^3.8.3",
-		"prettier-plugin-lint-md": "1.0.1",
+		"oxfmt": "0.82.0",
 		"reka-ui": "^2.10.4",
+		"rumdl": "0.4.1",
 		"simple-git-hooks": "^2.13.1",
 		"tailwind-merge": "^3.6.0",
 		"tailwindcss": "^4.3.3",
@@ -66,22 +79,8 @@
 		"vitest": "^2.1.9",
 		"vue": "^3.5.32"
 	},
-	"keywords": [
-		"ruan-cat",
-		"github",
-		"stars",
-		"list"
-	],
-	"license": "MIT",
-	"dependencies": {
-		"@iconify-icons/mdi": "^2.0.0",
-		"@iconify-icons/vscode-icons": "^2.0.2",
-		"@iconify/vue": "^5.0.1",
-		"@lucide/vue": "^1.38.0",
-		"@vueuse/core": "^14.4.0",
-		"citty": "^0.2.2",
-		"consola": "^3.4.2",
-		"degit": "^3.8.0",
-		"ofetch": "^1.5.1"
-	}
+	"engines": {
+		"node": ">=24.24.0"
+	},
+	"packageManager": "pnpm@12.4.1"
 }

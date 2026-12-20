@@ -1,0 +1,37 @@
+{
+	"printWidth": 120,
+	"useTabs": true,
+	"tabWidth": 2,
+	"jsxSingleQuote": true,
+	"semi": true,
+	"proseWrap": "preserve",
+	"sortPackageJson": { "sortScripts": false },
+	"endOfLine": "lf",
+	"ignorePatterns": [
+		"pnpm-lock.yaml",
+		"**/dist/**",
+		"**/node_modules/**",
+		"docs/.vitepress/dist/**",
+		"docs/.vitepress/cache/**",
+		"docs/index.md",
+		"docs/topics/**",
+		"artifacts/github-todos/ruan-cat.json",
+		"docs/public/artifacts/github-todos/ruan-cat.json",
+		"scripts/get-todo/repositories.json"
+	],
+	"insertFinalNewline": true,
+	"overrides": [
+		{
+			"files": ["**/*.md", "**/*.markdown"],
+			"options": {
+				"embeddedLanguageFormatting": "off"
+			}
+		},
+		{
+			"files": [".vscode/*.json"],
+			"options": {
+				"trailingComma": "none"
+			}
+		}
+	]
+}

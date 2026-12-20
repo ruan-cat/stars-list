@@ -1,5 +1,23 @@
 {
 	"files.eol": "\n",
+	"prettier.enable": false,
+	"editor.defaultFormatter": "oxc.oxc-vscode",
+	"editor.formatOnSave": true,
+	"editor.formatOnSaveMode": "file",
+	"oxc.enable.oxfmt": true,
+	"oxc.enable.oxlint": false,
+	"rumdl.enable": true,
+	"rumdl.lint.run": "onSave",
+	"rumdl.fixOnSave": false,
+	"editor.codeActionsOnSave": {
+		"source.fixAll.rumdl": "explicit"
+	},
+	"[markdown]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode"
+	},
+	"[skill]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode"
+	},
 	"files.exclude": {
 		"**/node_modules": true,
 		"**/.git": true,
@@ -30,11 +48,13 @@
 		"**/*.log": true
 	},
 	"files.associations": {
-		".cursorignore": "ignore"
+		".cursorignore": "ignore",
+		".vscode/extensions.json": "jsonc"
 	},
 	"explorer.fileNesting.enabled": true,
 	"explorer.fileNesting.patterns": {
-		"AGENTS.md": "CLAUDE.md,GEMINI.md,DESIGN.md"
+		"AGENTS.md": "CLAUDE.md,GEMINI.md,DESIGN.md",
+		"package.json": ".oxfmtrc.json,.rumdl.toml"
 	},
 	"terminal.integrated.cwd": "${workspaceFolder}",
 	"terminal.integrated.splitCwd": "workspaceRoot",

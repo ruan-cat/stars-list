@@ -5,6 +5,7 @@
  * @see https://github.com/lint-staged/lint-staged/blob/main/README.md#typescript
  */
 export default {
-	/** @see https://github.com/lint-staged/lint-staged/blob/main/README.md#automatically-fix-code-style-with-prettier-for-any-format-prettier-supports */
-	"*": "prettier --experimental-cli --write --no-parallel",
+	// 两组互斥，防止并发写回。先补正文间距，再按最终文本对齐 Markdown 表格。
+	"*.{md,markdown}": ["rumdl fmt --no-cache", "oxfmt --write --no-error-on-unmatched-pattern"],
+	"!(*.md|*.markdown)": "oxfmt --write --no-error-on-unmatched-pattern",
 };
