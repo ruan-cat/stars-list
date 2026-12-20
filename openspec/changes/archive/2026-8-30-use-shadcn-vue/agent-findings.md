@@ -193,7 +193,7 @@ session `todo-preview-20260930-e3381299a1aa`（Chrome 152.0.7977.54 / agent-brow
 5. **Tab 顺序**：搜索 input → 仓库 combobox → 分支 combobox → 类型 combobox → 树首项 展开 button，符合预期焦点顺序。
 6. **a11y 扫描基线**：见 F48。
 
-剩余 B-stage 缺口：完整 keyboard 矩阵（ArrowUp/ArrowDown/Enter/Space 树内导航与分支截图）；C-stage 故障/资源补证（首载失败、race `calls=1`、资源清单+SHA-256、hydration baseline 分离）；D-stage 独立复核（manifest checked/missing/mismatched/unreferenced）。本轮证据已固化，不勾选 4.5/4.6/4.1/4.2。
+剩余 B-stage 缺口：完整 keyboard 矩阵（ArrowUp/ArrowDown/Enter/Space 树内导航与分支截图）；C-stage 故障/资源补证（首载失败、race `calls=1`、资源清单 +SHA-256、hydration baseline 分离）；D-stage 独立复核（manifest checked/missing/mismatched/unreferenced）。本轮证据已固化，不勾选 4.5/4.6/4.1/4.2。
 
 ## F48 [active] 2026-09-30 TodoDashboard a11y 基线扫描结果
 

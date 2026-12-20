@@ -22,7 +22,7 @@
 
 - `resolveArtifactUrl`：浏览器端（存在 `location`）一律返回基于 `BASE_URL` 的同源路径（dev 为 `/artifacts/...`，Pages 为 `/stars-list/artifacts/...`），仅 SSR/构建期回退 raw URL；`VITE_GITHUB_TODO_ARTIFACT_URL` 环境变量覆盖优先级最高。
 - `ui/Select.vue`：`.ui-select__viewport` 规则改为 `:global(.ui-select__viewport)`。
-- 顺带修复的关联布局缺陷：树/平铺列表需要 `height: 100%` 才能在 `overflow:hidden` 的 SplitterPanel 内产生内部滚动条；dashboard 高度测量锚点必须取"状态栏底边"而不是"dashboard 顶边"。
+- 顺带修复的关联布局缺陷：树/平铺列表需要 `height: 100%` 才能在 `overflow:hidden` 的 SplitterPanel 内产生内部滚动条；dashboard 高度测量锚点必须取"状态栏底边"而不是 "dashboard 顶边"。
 
 ## 5. 验证方式
 

@@ -43,9 +43,7 @@ function count(nodes: TodoTreeNode[]): number {
 		:aria-live="artifact ? 'polite' : undefined"
 	>
 		<template v-if="artifact">
-			<span
-				><strong class="font-semibold text-primary">{{ visible }}</strong> 可见 TODO</span
-			>
+			<span><strong class="font-semibold text-primary">{{ visible }}</strong> 可见 TODO</span>
 			<span>{{ artifact.summary.repositoryCount }} 个仓库</span>
 			<span>已扫描 {{ artifact.summary.scannedRepositoryCount }}</span>
 			<span>已跳过 {{ repositoryCounts.skipped }}</span>

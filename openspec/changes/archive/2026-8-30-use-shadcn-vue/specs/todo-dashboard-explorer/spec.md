@@ -14,7 +14,7 @@
 
 - **GIVEN** 生产或本地 dev 环境打开 `/todos.html`
 - **WHEN** artifact 请求成功（HTTP 200）
-- **THEN** 状态栏展示"699 可见 TODO、78 个仓库、complete、生成于 <时间>"（数值随最新 artifact 浮动）
+- **THEN** 状态栏展示 "699 可见 TODO、78 个仓库、complete、生成于 <时间>"（数值随最新 artifact 浮动）
 - **AND** 左侧树按仓库分组展示，行内含仓库图标、仓库名与 TODO 计数
 
 #### Scenario: 扫描口径明确
