@@ -3,9 +3,9 @@
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans or superpowers:subagent-driven-development to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 > [!WARNING]
-> **2026-08-30 纠偏声明（覆盖本文的 Tech Stack 组件部分）：** 本文 Tech Stack 中的「shadcn-vue/Reka UI」按「手写 reka-ui primitives + scoped CSS」执行，该路线已作废。组件层使用 shadcn-vue + Tailwind。该次变更已归档在 `openspec/changes/archive/2026-8-30-use-shadcn-vue/`，其中「三个筛选共用同一个 Select」只描述当时的验收基线。
+> **2026-08-30 纠偏声明（覆盖本文的 Tech Stack 组件部分）：** 本文 Tech Stack 中的「shadcn-vue/Reka UI」按「手写 reka-ui primitives + scoped CSS」执行，该路线已作废。组件层使用 shadcn-vue + Tailwind。该次变更已归档在 `openspec/changes/archive/26-0830-use-shadcn-vue/`，其中「三个筛选共用同一个 Select」只描述当时的验收基线。
 >
-> **2026-11-28 筛选控件标准（覆盖本文和归档 spec 里的筛选选型）：** 仓库用 `TodoRepoCombobox.vue` 组合 `ui/combobox`，分支和类型用 `ui/Select.vue`。清空按钮只在已选中时出现，顺序是文字、清空按钮、箭头。仓库搜索框在弹层内，并且不回填已选仓库名。全文见 `docs/superpowers/specs/2026-08-26-github-todo-vitepress-ui-design.md` 第 8 节。本文的 Vue Query 数据层、tree model 与验收流程仍然有效。
+> **2026-11-28 筛选控件标准（覆盖本文和归档 spec 里的筛选选型）：** 仓库用 `TodoRepoCombobox.vue` 组合 `ui/combobox`，分支和类型用 `ui/Select.vue`。清空按钮只在已选中时出现，顺序是文字、清空按钮、箭头。仓库搜索框在弹层内，并且不回填已选仓库名。全文见 `docs/superpowers/specs/26-0826-github-todo-vitepress-ui-design.md` 第 8 节。本文的 Vue Query 数据层、tree model 与验收流程仍然有效。
 
 **Goal:** 在 VitePress 内交付一个采用 A「Explorer 密集型」布局的 GitHub TODO 浏览页面，使用 Vue Query 读取、缓存和刷新公开 artifact。
 
@@ -138,7 +138,7 @@
 
 **Files:**
 
-- Create: `docs/superpowers/reports/2026-08-26-github-todo-vitepress-ui-verification.md`
+- Create: `docs/superpowers/reports/26-0826-github-todo-vitepress-ui-verification.md`
 - Modify: `package.json` only if adding a browser smoke script
 
 - [ ] Step 1: 启动 VitePress Live Preview，使用 agent-browser 验证首屏 artifact、A Explorer 双栏、树节点折叠/展开和右侧详情联动。

@@ -1,6 +1,6 @@
 {
 	"name": "@ruan-cat-docs/stars-list",
-	"version": "0.0.0",
+	"version": "0.0.1",
 	"private": true,
 	"description": "阮喵喵的github star列表，是一个基于工作流自动更新的文档项目。",
 	"keywords": [

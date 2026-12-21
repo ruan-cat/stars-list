@@ -14,8 +14,8 @@
 
 ## 3. 关键误导点
 
-- `docs/superpowers/plans/2026-08-26-github-todo-vitepress-ui.md` 文首曾指向未归档路径 `openspec/changes/2026-8-30-use-shadcn-vue/`。该变更已在 `openspec/changes/archive/2026-8-30-use-shadcn-vue/`，而且里面的「三个筛选共用 Select」只是当时的验收基线。
-- `2026-08-26-todo-explorer-ui-regressions.md` 把「文字 → × → Chevron」和固定箭头槽写在一起。顺序仍然对，固定空位不对。
+- `docs/superpowers/plans/26-0826-github-todo-vitepress-ui.md` 文首曾指向未归档路径 `openspec/changes/26-0830-use-shadcn-vue/`。该变更已在 `openspec/changes/archive/26-0830-use-shadcn-vue/`，而且里面的「三个筛选共用 Select」只是当时的验收基线。
+- `26-0826-todo-explorer-ui-regressions.md` 把「文字 → × → Chevron」和固定箭头槽写在一起。顺序仍然对，固定空位不对。
 - 2026-08-26 验证记录里的「三个 Reka Select」是当天观察，不是现行实现。
 
 ## 4. 有效修复
@@ -24,7 +24,7 @@
 - 清空按钮只在该维有值时渲染，放在文字和箭头之间，并且是触发器按钮的兄弟节点。
 - 仓库搜索框在弹层内部，`display-value` 固定返回空字符串。
 - 选项值仍禁止空字符串，全部项使用 `__all__`，写回筛选模型时转成 `""`。
-- 现行规格写在 `docs/superpowers/specs/2026-08-26-github-todo-vitepress-ui-design.md` 第 8 节。计划、验证记录、原型注释、归档 OpenSpec 和本目录更早案例都已指向这一节。
+- 现行规格写在 `docs/superpowers/specs/26-0826-github-todo-vitepress-ui-design.md` 第 8 节。计划、验证记录、原型注释、归档 OpenSpec 和本目录更早案例都已指向这一节。
 
 ## 5. 验证方式
 
@@ -35,7 +35,7 @@
 ## 6. 后续约束
 
 - 改筛选前先读设计规格第 8 节。归档 spec、2026-08-26 计划正文和原型里的三个原生 `select` 不能当作现行选型。
-- 业务文件不要回到直接拼 `reka-ui`。这条纪律在 `AGENTS.md` 的「vue 组件编写规则」，事故记录是 `2026-11-29-do-not-hand-assemble-reka-ui.md`。
+- 业务文件不要回到直接拼 `reka-ui`。这条纪律在 `AGENTS.md` 的「vue 组件编写规则」，事故记录是 `26-1129-do-not-hand-assemble-reka-ui.md`。
 - 保留清空能力。换组件库时，选中态必须还能从触发器上删除。
 - 仓库搜索框不得回填已选仓库名。分支和类型不加搜索框。
 - 未选中不预留清空按钮空位。清空按钮不嵌进触发器按钮内部。

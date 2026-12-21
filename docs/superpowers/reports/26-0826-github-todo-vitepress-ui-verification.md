@@ -1,6 +1,6 @@
 # GitHub TODO Tree UI 验证记录
 
-> 本文记录 2026-08-26 当天的验证结果。文中「仓库/分支/kind 三个 Reka Select」是当时页面的观察，不是现行实现。2026-11-28 起，仓库使用 Combobox，分支和类型使用 Select，标准见 `docs/superpowers/specs/2026-08-26-github-todo-vitepress-ui-design.md` 第 8 节。
+> 本文记录 2026-08-26 当天的验证结果。文中「仓库/分支/kind 三个 Reka Select」是当时页面的观察，不是现行实现。2026-11-28 起，仓库使用 Combobox，分支和类型使用 Select，标准见 `docs/superpowers/specs/26-0826-github-todo-vitepress-ui-design.md` 第 8 节。
 
 ## 结果
 

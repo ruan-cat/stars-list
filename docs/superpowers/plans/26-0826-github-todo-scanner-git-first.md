@@ -216,7 +216,7 @@ Run `pnpm todo:test` and `pnpm exec prettier --experimental-cli --check --no-par
 
 - Modify: `scripts/get-todo/fixtures/expected.json`
 - Create: `scripts/get-todo/fixtures/manifest.json`
-- Create: `docs/superpowers/reports/2026-08-26-github-todo-git-first-verification.md`
+- Create: `docs/superpowers/reports/26-0826-github-todo-git-first-verification.md`
 
 - [ ] **Step 1: Run the complete offline suite**
 

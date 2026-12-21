@@ -18,7 +18,7 @@ VitePress 站点展示按仓库主题分类的 GitHub stars 和 TODO。[站点�
 ## 组件、验收与复盘
 
 - 改 `components.json`、注册表或运行组件 CLI 前先读 [shadcn-vue 技能](.agents/skills/shadcn-vue/SKILL.md) 并查现有组件，复用语义令牌。技能只通过安装器从 `unovue/shadcn-vue` 安装或升级，以 [skills-lock.json](skills-lock.json) 为准。格式化该技能目录或锁文件须明确授权，禁止新增 ignore 来掩盖差异。
-- 业务组件只组合由 shadcn-vue CLI 按 [components.json](components.json) 生成的 [ui 组件](docs/.vitepress/theme/components/ui)，可从 `reka-ui` 导入类型。仓库筛选 `TodoRepoCombobox.vue` 组合 `ui/combobox` 和 `ui/button`，交互见 [TODO UI 设计第 8 节](docs/superpowers/specs/2026-08-26-github-todo-vitepress-ui-design.md)。
+- 业务组件只组合由 shadcn-vue CLI 按 [components.json](components.json) 生成的 [ui 组件](docs/.vitepress/theme/components/ui)，可从 `reka-ui` 导入类型。仓库筛选 `TodoRepoCombobox.vue` 组合 `ui/combobox` 和 `ui/button`，交互见 [TODO UI 设计第 8 节](docs/superpowers/specs/26-0826-github-todo-vitepress-ui-design.md)。
 - 浏览器调试、截图、登录或验收先读全局 `use-agent-browser`，再读 [本地派生技能](.agents/skills/use-agent-browser/SKILL.md) 的页面范围、会话、证据和 axe 约定。本地派生技能不进锁文件，不用安装器覆盖。
 - 已解决问题见 [事故索引](docs/incidents/README.md)。新增复盘用全局 `record-bug-fix-memory` 技能记录。按要求写报告到 `docs/reports/YYYY-MM-DD-英文短横线名.md`，中文一级标题带日期，开头注明 Agent 和模型，日志块标 `log`。
 - Vue 组件使用短横线命名，顺序为 `<script setup lang="ts">`、`<template>`、`<style scoped>`，文件头说明用途，页面另标业务名和访问地址。控制 UnoCSS 全局 shortcuts，JS/TS 注释用 JSDoc，`@example` 用单行示例。Markdown 表格居中，三级标题编号，Vue 示例用 `vue` 围栏及 `<template>`。

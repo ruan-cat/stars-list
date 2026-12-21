@@ -1,6 +1,6 @@
 # GitHub TODO 扫描器 Git-first/degit 迁移设计
 
-> 状态：已确认，作为 `2026-08-26-github-todo-scanner-design.md` 的后续 superseding 设计。旧文档保留历史方案，不得与本设计混用。
+> 状态：已确认，作为 `26-0826-github-todo-scanner-design.md` 的后续 superseding 设计。旧文档保留历史方案，不得与本设计混用。
 
 ## 1. 目标
 

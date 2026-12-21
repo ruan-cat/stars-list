@@ -3,7 +3,7 @@
 > 状态：已确认，作为 GitHub TODO 扫描器之后的前端实现工件。正式页面采用 A「Explorer 密集型」方案；HTML 原型只作为视觉参考，不再继续扩展原型功能。
 
 > [!WARNING]
-> **2026-08-30 纠偏声明：** 本文按「手写 reka-ui primitives」做组件的路线已作废。样式体系使用 shadcn-vue + Tailwind，令牌桥接 Teek 变量。该次变更已归档在 `openspec/changes/archive/2026-8-30-use-shadcn-vue/`。
+> **2026-08-30 纠偏声明：** 本文按「手写 reka-ui primitives」做组件的路线已作废。样式体系使用 shadcn-vue + Tailwind，令牌桥接 Teek 变量。该次变更已归档在 `openspec/changes/archive/26-0830-use-shadcn-vue/`。
 >
 > **2026-11-28 筛选标准：** 筛选控件以本文第 8 节为准。仓库用 Combobox，分支和类型用 Select。归档变更里「三个筛选共用同一个 Select」只保留作当时的验收记录，不能覆盖第 8 节。页面目标、信息架构和验收心智模型仍然有效。
 

@@ -1,6 +1,6 @@
 # 2026-08-26 GitHub TODO Explorer UI 连续回归
 
-> 2026-11-28 起，本文第 4 节「三个筛选都用 Select、固定箭头槽」不再作为现行实现。仓库改为 Combobox，清空按钮只在已选中时出现。现行标准见 `docs/superpowers/specs/2026-08-26-github-todo-vitepress-ui-design.md` 第 8 节，以及 `2026-11-28-todo-filter-combobox-clear.md`。空字符串不能当选项值、清空按钮必须在箭头左侧、Portal 弹层必须真正挂出去，这三条仍然有效。
+> 2026-11-28 起，本文第 4 节「三个筛选都用 Select、固定箭头槽」不再作为现行实现。仓库改为 Combobox，清空按钮只在已选中时出现。现行标准见 `docs/superpowers/specs/26-0826-github-todo-vitepress-ui-design.md` 第 8 节，以及 `26-1128-todo-filter-combobox-clear.md`。空字符串不能当选项值、清空按钮必须在箭头左侧、Portal 弹层必须真正挂出去，这三条仍然有效。
 
 ## 1. 问题现象
 

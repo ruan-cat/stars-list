@@ -1,4 +1,4 @@
-> **2026-11-28：** 本提案已归档。筛选控件的现行标准见 `docs/superpowers/specs/2026-08-26-github-todo-vitepress-ui-design.md` 第 8 节。仓库不再和分支、类型共用同一个 Select。
+> **2026-11-28：** 本提案已归档。筛选控件的现行标准见 `docs/superpowers/specs/26-0826-github-todo-vitepress-ui-design.md` 第 8 节。仓库不再和分支、类型共用同一个 Select。
 
 ## Why
 

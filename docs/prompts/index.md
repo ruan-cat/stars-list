@@ -76,7 +76,7 @@ logger.info(`${packageName} v${packageVersion} is running...`);
 1. 在 docs 内编写脚本。
 2. typescript 脚本。不是 javascript。
 3. 代码格式和风格，模仿 `docs\split-topics.ts` 。
-4. 其他的代码编写风格 spec 规格，请阅读 `openspec\changes\archive\2025-12-11-add-topic-splitting-script\specs\development-guidelines\spec.md` 文档。
+4. 其他的代码编写风格 spec 规格，请阅读 `openspec\changes\archive\25-1211-add-topic-splitting-script\specs\development-guidelines\spec.md` 文档。
 
 ### 脚本使用规范要求 spec
 
@@ -423,8 +423,8 @@ VitePress 已正常完成 client bundle、SSR bundle 和页面渲染，但 SSR �
 
 1. 重做你的历史任务工件。我们的本次任务是 `继续优化 TodoDashboard 的视觉效果`，你重做历史的任务工件，说清楚之前的选用 `Reka UI` 的方案很离谱。
 2. 删除、更改掉旧 memorix 的历史决策，不对。
-3. 你按照 openspec 系列技能，和 do-long-task 技能的要求，在 `openspec\changes\2026-8-30-use-shadcn-vue` 新建一个长任务工件。我们要新建 `openspec\changes\2026-8-30-use-shadcn-vue` 长任务。
-4. `2026-8-30-use-shadcn-vue` 长任务的任务安排：
+3. 你按照 openspec 系列技能，和 do-long-task 技能的要求，在 `openspec\changes\26-0830-use-shadcn-vue` 新建一个长任务工件。我们要新建 `openspec\changes\26-0830-use-shadcn-vue` 长任务。
+4. `26-0830-use-shadcn-vue` 长任务的任务安排：
    - 迁移 shadcn-vue CLI 。迁移标准的 shadcn-vue 方案。
    - 让 tailwindcss 兼容识别主题是 Teek 变量体系。
    - 用你的视觉能力，对现在现成的功能。做清晰的记录。确保重构之后，我们不会丢失最基础的功能和视觉效果。你要针对现在的已实现的功能情况，列举清楚功能清单，视觉效果，基础功能，交互情况等一系列 `验收细节`。确保你重构组件后，我们新的组件实现的效果仍旧和 `验收细节` 相对应。
@@ -433,19 +433,19 @@ VitePress 已正常完成 client bundle、SSR bundle 和页面渲染，但 SSR �
    - 用 init-ai-md 技能的指导，及时在 AI 记忆文档内更新你增加的项目级别技能，
    - 重构替换现在的组件，从 `Reka UI` 方案换成正规的 `shadcn-vue` 和 `tailwindcss` 方案。
 
-## 011 <!-- 已完成审核 ZCode ；claude模型太慢了； codex pro20正在做 --> 验收审核 `openspec\changes\2026-8-30-use-shadcn-vue` 任务工件
+## 011 <!-- 已完成审核 ZCode ；claude模型太慢了； codex pro20正在做 --> 验收审核 `openspec\changes\26-0830-use-shadcn-vue` 任务工件
 
-`openspec\changes\2026-8-30-use-shadcn-vue` 长任务的截图做的很好，但是我不信任里面的内容是否做的很有深度，很有细节。所以我不放心，需要你来完成审核核验。
+`openspec\changes\26-0830-use-shadcn-vue` 长任务的截图做的很好，但是我不信任里面的内容是否做的很有深度，很有细节。所以我不放心，需要你来完成审核核验。
 
 另外，上一次任务内，要求的是用 content7 和 find-skills 技能，去找正式的 `shadcn-vue` 组件库对应的最佳实践的指导 skills，安装成项目级别的本地 skills，未来开发将要按照这个要求来完成。但是上次任务竟然是手写了一个 `.agents\skills\shadcn-vue` 技能，根本不是去外部找的，也没有触发 skills 包的本地安装，也没有本地的 skills 技能锁文件。这个官方技能需要你去找，找到然后删掉刚才胡乱增加的 `.agents\skills\shadcn-vue` 技能，然后按照 init-ai-md 技能的指导，更新 AI 记忆文档的要求。
 
 ---
 
-`openspec\changes\2026-8-30-use-shadcn-vue` 长任务工件，是否说清楚了使用 agent browser 的 Chrome 浏览器完成本地 dev、preview、和生产环境的浏览器实际视觉验收，浏览器交互测试，以及证据截图归档的 spec 规范？
+`openspec\changes\26-0830-use-shadcn-vue` 长任务工件，是否说清楚了使用 agent browser 的 Chrome 浏览器完成本地 dev、preview、和生产环境的浏览器实际视觉验收，浏览器交互测试，以及证据截图归档的 spec 规范？
 
-### <!-- 任务接力；任务工件的验收标准和agent browser执行出现大问题，导致出现大幅度的时间和token浪费； codex pro20 goal 正在做 --> 执行推进 `openspec\changes\2026-8-30-use-shadcn-vue` 长任务
+### <!-- 任务接力；任务工件的验收标准和agent browser执行出现大问题，导致出现大幅度的时间和token浪费； codex pro20 goal 正在做 --> 执行推进 `openspec\changes\26-0830-use-shadcn-vue` 长任务
 
-你的测试范围是不是不对啊？你怎么在测试别的页面？按照 openspec\changes\2026-8-30-use-shadcn-vue 最初的任务，不是要测试 todo 页面的迁移改造情况么？你是不是丢失核心任务了？
+你的测试范围是不是不对啊？你怎么在测试别的页面？按照 openspec\changes\26-0830-use-shadcn-vue 最初的任务，不是要测试 todo 页面的迁移改造情况么？你是不是丢失核心任务了？
 
 ---
 
@@ -484,15 +484,15 @@ VitePress 已正常完成 client bundle、SSR bundle 和页面渲染，但 SSR �
 ---
 
 你为什么过度扣 4.2 的像素 diff 是 4.60%，明确未通过。的事情呢？我们页面是响应式的，你都不考虑响应式就做验收么？你怎么钻牛角尖啊？扣像素？
-我们 `openspec\changes\2026-8-30-use-shadcn-vue\evidence` 里面确实有很多截图，你是不是过于迷信截图的离谱严苛标准了？所以你才没办法认为功能完成验收了？而在视觉上面陷入完美主义，过度拘泥无意义的细节了？只要不太偏离离谱就行了，你是不是过于死磕完整复原了？
+我们 `openspec\changes\26-0830-use-shadcn-vue\evidence` 里面确实有很多截图，你是不是过于迷信截图的离谱严苛标准了？所以你才没办法认为功能完成验收了？而在视觉上面陷入完美主义，过度拘泥无意义的细节了？只要不太偏离离谱就行了，你是不是过于死磕完整复原了？
 
 ---
 
-我注意到你在 `openspec\changes\2026-8-30-use-shadcn-vue` 内设计了很多无障碍相关的功能，这些功能你是怎么实现的？你使用那些现成的方案实现的？你在用 agent browser 做测试时，agent browser 有合适的办法实现对前端项目无障碍功能的测试么？是不是测试的时候遇到困难了？你需要额外写脚本来实现无障碍功能的测试么？你要更新局部技能 `.agents\skills\use-agent-browser` 么？
+我注意到你在 `openspec\changes\26-0830-use-shadcn-vue` 内设计了很多无障碍相关的功能，这些功能你是怎么实现的？你使用那些现成的方案实现的？你在用 agent browser 做测试时，agent browser 有合适的办法实现对前端项目无障碍功能的测试么？是不是测试的时候遇到困难了？你需要额外写脚本来实现无障碍功能的测试么？你要更新局部技能 `.agents\skills\use-agent-browser` 么？
 
-### <!-- 已完成； 2026-9-30 TRAE Work 正在做 --> 执行 `openspec\changes\2026-8-30-use-shadcn-vue` 长任务
+### <!-- 已完成； 2026-9-30 TRAE Work 正在做 --> 执行 `openspec\changes\26-0830-use-shadcn-vue` 长任务
 
-继续执行 `openspec\changes\2026-8-30-use-shadcn-vue` 长任务
+继续执行 `openspec\changes\26-0830-use-shadcn-vue` 长任务
 
 ## 012 <!-- 已完成 WorkBuddy ai 正在做 --> 迁移局部技能到 monorepo 项目内
 

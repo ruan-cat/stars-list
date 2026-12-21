@@ -5,7 +5,7 @@
 - 报告工具：Codex 主代理、PowerShell、OpenSpec CLI、agent-browser 0.35.0
 - AI 模型：GPT-5.6 Terra（按本轮任务执行配置；运行时未提供更细的模型身份字段）
 - 独立复核：Codex 子代理 `gate37_reviewer`（只读复核，未启动浏览器）
-- 报告范围：`openspec/changes/2026-8-30-use-shadcn-vue` 的验收设计、浏览器执行过程、证据链和当前收尾状态。该目录后来归档到 `openspec/changes/archive/2026-8-30-use-shadcn-vue/`。筛选控件的现行标准见 `docs/superpowers/specs/2026-08-26-github-todo-vitepress-ui-design.md` 第 8 节，本文不规定仓库、分支、类型用哪一个组件。
+- 报告范围：`openspec/changes/26-0830-use-shadcn-vue` 的验收设计、浏览器执行过程、证据链和当前收尾状态。该目录后来归档到 `openspec/changes/archive/26-0830-use-shadcn-vue/`。筛选控件的现行标准见 `docs/superpowers/specs/26-0826-github-todo-vitepress-ui-design.md` 第 8 节，本文不规定仓库、分支、类型用哪一个组件。
 
 ## 0. 摘要
 
@@ -28,7 +28,7 @@
 |  TODO 数据层测试  | `pnpm todo:test`，30/30                                                                                |         通过         |
 |     类型检查      | `pnpm exec tsc --noEmit`                                                                               |         通过         |
 |  VitePress 构建   | `pnpm docs:build`，最近一次 66.78s，exit 0                                                             |         通过         |
-| OpenSpec 结构校验 | `openspec validate 2026-8-30-use-shadcn-vue --strict`                                                  |         通过         |
+| OpenSpec 结构校验 | `openspec validate 26-0830-use-shadcn-vue --strict`                                                    |         通过         |
 |     dev 补证      | §28，单 session 新增 13 张截图；独立 reviewer `checked=13 mismatches=0`                                | 证据有效，但只是补证 |
 |     进程收束      | agent-browser close、停止 dev 服务、cleanup dry-run `CandidateCount=0`                                 |         通过         |
 

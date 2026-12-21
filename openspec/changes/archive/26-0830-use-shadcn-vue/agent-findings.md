@@ -4,11 +4,11 @@
 
 ## F1 [active] Reka Portal 弹层禁止 enter-only 动画
 
-Reka Presence 关闭时按计算样式 `animationName` 决定是否等待 `animationend`；enter-only 动画（只在 `[data-state=open]` 声明）在关闭时可能残留弹层并附带 `disableOutsidePointerEvents` 拦截全页。证据：`.agents/skills/record-bug-fix-memory/2026-08-29-select-presence-animation-leftover.md`。动作：重构中弹层动画成对（open+closed）或不用（design.md D6），回归必测三种关闭路径的 DOM 卸载。
+Reka Presence 关闭时按计算样式 `animationName` 决定是否等待 `animationend`；enter-only 动画（只在 `[data-state=open]` 声明）在关闭时可能残留弹层并附带 `disableOutsidePointerEvents` 拦截全页。证据：`.agents/skills/record-bug-fix-memory/26-0829-select-presence-animation-leftover.md`。动作：重构中弹层动画成对（open+closed）或不用（design.md D6），回归必测三种关闭路径的 DOM 卸载。
 
 ## F2 [active] scoped CSS 无法命中 Reka Portal 内容
 
-`SelectContent/SelectItem` 渲染在组件树外的 portal 容器，scoped 属性匹配不到，样式必须 `:global()` 或全局块。证据：`2026-08-28-todo-artifact-same-origin-url-and-portal-scoped-css.md`。动作：Tailwind 方案天然规避（工具类直接写在元素上），旧坑不再适用，但定制滚动条等仍需确认落点。
+`SelectContent/SelectItem` 渲染在组件树外的 portal 容器，scoped 属性匹配不到，样式必须 `:global()` 或全局块。证据：`26-0828-todo-artifact-same-origin-url-and-portal-scoped-css.md`。动作：Tailwind 方案天然规避（工具类直接写在元素上），旧坑不再适用，但定制滚动条等仍需确认落点。
 
 ## F3 [active] shadcn-vue CLI 对非标准 srcDir 的适配未验证
 
@@ -16,7 +16,7 @@ VitePress 站点 srcDir 为 `docs/`，CLI 默认假设标准 Vue 工程结构。
 
 ## F4 [resolved] artifact 生产 URL 曾指向 raw.githubusercontent 导致部分网络不可用
 
-已改为同源 `BASE_URL` 路径（`resolveArtifactUrl`），`get-todo.yml` 同步复制到 `docs/public/`。证据：`2026-08-28-todo-artifact-same-origin-url-and-portal-scoped-css.md`。重构不得触碰 `resolveArtifactUrl` 语义。
+已改为同源 `BASE_URL` 路径（`resolveArtifactUrl`），`get-todo.yml` 同步复制到 `docs/public/`。证据：`26-0828-todo-artifact-same-origin-url-and-portal-scoped-css.md`。重构不得触碰 `resolveArtifactUrl` 语义。
 
 ## F5 [active] Reka 触发器存在 10px 指针位移守卫（测试注意项）
 
@@ -24,7 +24,7 @@ VitePress 站点 srcDir 为 `docs/`，CLI 默认假设标准 Vue 工程结构。
 
 ## F6 [superseded] OpenSpec 仅完成基线，主体迁移未实施（早期结论）
 
-初次审核时 `openspec instructions apply --change "2026-8-30-use-shadcn-vue" --json` 返回 20 项任务中仅 3 项完成、17 项剩余；随后按用户确认新增可访问性任务 3.7，再新增三环境浏览器验收任务 2.5、4.5–4.7，当前总计 24 项、完成 3 项、剩余 21 项。`tasks.md` 的 2.1–5.2 仍全部未勾选。当前 `package.json` 没有 `tailwindcss` / `@tailwindcss/vite`，`docs/.vitepress/config.ts` 未接入 Tailwind，且不存在 `components.json`。因此该 change 只能判定为规划完成，不能验收或归档。
+初次审核时 `openspec instructions apply --change "26-0830-use-shadcn-vue" --json` 返回 20 项任务中仅 3 项完成、17 项剩余；随后按用户确认新增可访问性任务 3.7，再新增三环境浏览器验收任务 2.5、4.5–4.7，当前总计 24 项、完成 3 项、剩余 21 项。`tasks.md` 的 2.1–5.2 仍全部未勾选。当前 `package.json` 没有 `tailwindcss` / `@tailwindcss/vite`，`docs/.vitepress/config.ts` 未接入 Tailwind，且不存在 `components.json`。因此该 change 只能判定为规划完成，不能验收或归档。
 
 ## F7 [active] 基线截图与量化口述缺少可复核元数据
 
