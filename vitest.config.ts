@@ -13,7 +13,7 @@ export default defineConfig({
 	},
 	test: {
 		environment: "happy-dom",
-		include: ["docs/.vitepress/theme/components/**/*.component.test.ts"],
+		include: ["docs/.vitepress/theme/components/**/*.component.test.ts", "docs/tests/search.test.ts"],
 		clearMocks: true,
 		restoreMocks: true,
 	},

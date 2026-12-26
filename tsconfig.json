@@ -18,6 +18,6 @@
 		"baseUrl": ".",
 		"paths": { "@/*": ["docs/.vitepress/theme/*"] }
 	},
-	"include": ["docs/.vitepress/**/*.ts", "scripts/**/*.ts"],
-	"exclude": ["**/*.test.ts"]
+	"include": ["docs/.vitepress/**/*.ts", "docs/tests/**/*.test.ts", "scripts/**/*.ts", "vitest.config.ts"],
+	"exclude": ["docs/.vitepress/**/*.test.ts", "scripts/**/*.test.ts"]
 }

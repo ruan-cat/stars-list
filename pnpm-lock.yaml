@@ -260,6 +260,9 @@ importers:
       lucide-vue-next:
         specifier: ^1.0.0
         version: 1.0.0(vue@3.5.32(typescript@5.9.3))
+      minisearch:
+        specifier: 7.2.0
+        version: 7.2.0
       oxfmt:
         specifier: 0.82.0
         version: 0.82.0
@@ -284,6 +287,9 @@ importers:
       tsx:
         specifier: ^4.23.12
         version: 4.23.12
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
       vite:
         specifier: 5.4.21
         version: 5.4.21(@types/node@26.3.0)(less@4.6.4)(lightningcss@1.32.0)

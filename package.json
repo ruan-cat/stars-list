@@ -33,7 +33,9 @@
 		"todo:scan": "tsx scripts/get-todo/cli.ts",
 		"todo:validate": "tsx scripts/get-todo/validate.ts",
 		"todo:test": "tsx --test scripts/get-todo/*.test.ts",
-		"test:components": "vitest --config vitest.config.ts run"
+		"test:components": "vitest run docs/.vitepress/theme/components",
+		"test:search": "vitest run docs/tests/search.test.ts",
+		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
 		"@iconify-icons/mdi": "^2.0.0",
@@ -65,6 +67,7 @@
 		"happy-dom": "^20.12.0",
 		"lint-staged": "^16.4.0",
 		"lucide-vue-next": "^1.0.0",
+		"minisearch": "7.2.0",
 		"oxfmt": "0.82.0",
 		"reka-ui": "^2.10.4",
 		"rumdl": "0.4.1",
@@ -73,6 +76,7 @@
 		"tailwindcss": "^4.3.3",
 		"taze": "^19.11.0",
 		"tsx": "^4.23.12",
+		"typescript": "5.9.3",
 		"vite": "5.4.21",
 		"vitepress": "^1.6.4",
 		"vitepress-demo-plugin": "^1.5.1",
