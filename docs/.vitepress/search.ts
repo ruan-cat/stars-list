@@ -1,3 +1,8 @@
+/** 项目弹窗通过独立别名懒加载原文档搜索，避免再次命中导航栏的替换规则。 */
+export const documentSearchAlias = {
+	"@stars/document-search.vue": "vitepress/dist/client/theme-default/components/VPLocalSearchBox.vue",
+};
+
 /** Stars 按标题整节索引。预览会滚到第一个高亮词，短仓库名被近似词抢先命中时，目标就会落在可视区外。 */
 export const searchOptions = {
 	/** 输入 fde 时只找原词及其前缀扩展，避免 de、fe、ide 等近似词抢占预览。 */

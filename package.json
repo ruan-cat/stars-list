@@ -34,7 +34,7 @@
 		"todo:validate": "tsx scripts/get-todo/validate.ts",
 		"todo:test": "tsx --test scripts/get-todo/*.test.ts",
 		"test:components": "vitest run docs/.vitepress/theme/components",
-		"test:search": "vitest run docs/tests/search.test.ts",
+		"test:search": "vitest run docs/tests/search.test.ts stars-search.component.test.ts",
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {

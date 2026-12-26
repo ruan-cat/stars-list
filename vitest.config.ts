@@ -1,6 +1,7 @@
 import vue from "@vitejs/plugin-vue";
 import { defineConfig } from "vitest/config";
 import { fileURLToPath, URL } from "node:url";
+import { documentSearchAlias } from "./docs/.vitepress/search";
 
 const themeRoot = fileURLToPath(new URL("./docs/.vitepress/theme", import.meta.url));
 
@@ -9,6 +10,7 @@ export default defineConfig({
 	resolve: {
 		alias: {
 			"@": themeRoot,
+			...documentSearchAlias,
 		},
 	},
 	test: {

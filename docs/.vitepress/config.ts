@@ -11,7 +11,7 @@ import { adjustTitleFormat } from "../adjust-title-format";
 import { shouldGenerateDerivedDocs } from "../derived-docs";
 import { escapeVueInterpolations } from "../escape-vue-interpolations";
 import { serveArtifacts } from "./serve-artifacts-plugin";
-import { searchOptions } from "./search";
+import { documentSearchAlias, searchOptions } from "./search";
 import tailwindcss from "@tailwindcss/vite";
 import { fileURLToPath } from "node:url";
 
@@ -49,7 +49,14 @@ const userConfig = setUserConfig(
 			socialLinks: [{ icon: "github", link: "https://github.com/ruan-cat/stars-list" }],
 		},
 		vite: {
-			resolve: { alias: { "@": themeRoot } },
+			resolve: {
+				alias: {
+					"@": themeRoot,
+					...documentSearchAlias,
+					/** 保留 VitePress 自带的按钮和快捷键，只替换它们打开的弹窗。 */
+					"./VPLocalSearchBox.vue": fileURLToPath(new URL("./theme/components/stars-search.vue", import.meta.url)),
+				},
+			},
 		},
 	},
 	{
