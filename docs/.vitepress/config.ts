@@ -11,6 +11,7 @@ import { adjustTitleFormat } from "../adjust-title-format";
 import { shouldGenerateDerivedDocs } from "../derived-docs";
 import { escapeVueInterpolations } from "../escape-vue-interpolations";
 import { serveArtifacts } from "./serve-artifacts-plugin";
+import { searchOptions } from "./search";
 import tailwindcss from "@tailwindcss/vite";
 import { fileURLToPath } from "node:url";
 
@@ -36,6 +37,14 @@ const userConfig = setUserConfig(
 		description,
 		head: [["link", { rel: "icon", type: "image/svg+xml", href: headIconHref }]],
 		themeConfig: {
+			search: {
+				provider: "local",
+				options: {
+					/** 分类标题（如 others）看不出命中了哪个仓库，首次搜索默认展开正文并显示高亮。 */
+					detailedView: true,
+					miniSearch: { searchOptions },
+				},
+			},
 			editLink: { pattern: "https://github.com/ruan-cat/stars-list/blob/dev/docs/:path" },
 			socialLinks: [{ icon: "github", link: "https://github.com/ruan-cat/stars-list" }],
 		},
