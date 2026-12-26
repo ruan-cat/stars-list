@@ -92,6 +92,8 @@ async function navigate(event: KeyboardEvent) {
 
 <style scoped>
 dialog {
+	/* 导航栏默认不换行，仓库的长描述需要在弹窗内折行。 */
+	white-space: normal;
 	position: fixed;
 	inset: 0;
 	margin: 8vh auto auto;
