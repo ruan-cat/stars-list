@@ -47,6 +47,11 @@ jobs:
       - name: 安装依赖
         run: pnpm install --frozen-lockfile
 
+      - name: 检查类型和 Stars 搜索匹配
+        run: |
+          pnpm run typecheck
+          pnpm run test:search
+
       - name: 打包项目
         run: pnpm run build
 
