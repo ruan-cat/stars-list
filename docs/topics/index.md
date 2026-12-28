@@ -194,6 +194,7 @@
 - [telegram-bot](#telegram-bot)
 - [terminal](#terminal)
 - [text-to-speech](#text-to-speech)
+- [tiktok](#tiktok)
 - [trading](#trading)
 - [tui](#tui)
 - [typescript](#typescript)
@@ -393,6 +394,8 @@
 
 ## ai-agents 
 
+- [Graphicle-AI/graphicle](https://github.com/Graphicle-AI/graphicle) - Graphify, ported to Rust. Plus memory. Code graph and memory for your coding agents, in one Rust program. For Claude Code, Codex, Cursor and any MCP client.
+- [Cygnux-Labs/Tracekit](https://github.com/Cygnux-Labs/Tracekit) - Tracekit records what your AI agents do, decides each tool call before it runs, and gives you a signed record anyone can verify offline: tamper-evident tracing, policy gates and cross-checks for AI ag
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 - [jazzenchen/agent-hud-open](https://github.com/jazzenchen/agent-hud-open) - A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your wa
 - [FGTCA/xqc-skill](https://github.com/FGTCA/xqc-skill) - 100% Vibe, 0% Coding — Agent-oriented ISA-xQc-v1 client emulation skill, exhausted-Claude voice protocol, and external xQcnese transpiler
@@ -678,6 +681,8 @@
 
 ## claude-code 
 
+- [Graphicle-AI/graphicle](https://github.com/Graphicle-AI/graphicle) - Graphify, ported to Rust. Plus memory. Code graph and memory for your coding agents, in one Rust program. For Claude Code, Codex, Cursor and any MCP client.
+- [Cygnux-Labs/Tracekit](https://github.com/Cygnux-Labs/Tracekit) - Tracekit records what your AI agents do, decides each tool call before it runs, and gives you a signed record anyone can verify offline: tamper-evident tracing, policy gates and cross-checks for AI ag
 - [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 - [jazzenchen/agent-hud-open](https://github.com/jazzenchen/agent-hud-open) - A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your wa
 - [FGTCA/xqc-skill](https://github.com/FGTCA/xqc-skill) - 100% Vibe, 0% Coding — Agent-oriented ISA-xQc-v1 client emulation skill, exhausted-Claude voice protocol, and external xQcnese transpiler
@@ -908,6 +913,7 @@
 
 ## developer-tools 
 
+- [Graphicle-AI/graphicle](https://github.com/Graphicle-AI/graphicle) - Graphify, ported to Rust. Plus memory. Code graph and memory for your coding agents, in one Rust program. For Claude Code, Codex, Cursor and any MCP client.
 - [sidwebworks/nit](https://github.com/sidwebworks/nit) - Code review for power users: go to definition and search across the repository in any pull request, from the keyboard. Runs on your computer.
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
@@ -1060,6 +1066,8 @@
 
 ## game 
 
+- [Open-Yami-Community/yami-rpg-engine](https://github.com/Open-Yami-Community/yami-rpg-engine) - 一个由Yami开源的游戏引擎
+- [Open-Yami-Community/yami-rpg-editor](https://github.com/Open-Yami-Community/yami-rpg-editor) - 一个由yami开源的游戏引擎
 - [samuelcardillo/MMORPGMaker-MV](https://github.com/samuelcardillo/MMORPGMaker-MV) - Plugin to transform RPG Maker MZ to MMORPG Maker MZ
 - [EvanBacon/Expo-Crossy-Road](https://github.com/EvanBacon/Expo-Crossy-Road) - 🐥🚙 Crossy Road game clone made in Expo (iOS, Android, web), THREE.js, Tween, React Native. 🐔
 
@@ -1076,6 +1084,8 @@
 
 ## game-engine 
 
+- [Open-Yami-Community/yami-rpg-engine](https://github.com/Open-Yami-Community/yami-rpg-engine) - 一个由Yami开源的游戏引擎
+- [Open-Yami-Community/yami-rpg-editor](https://github.com/Open-Yami-Community/yami-rpg-editor) - 一个由yami开源的游戏引擎
 - [ZSeven-W/op-nova](https://github.com/ZSeven-W/op-nova) - OP Nova · 星启 — An AI-native game engine for macOS, Windows and Linux, built with Rust for faster execution and stronger memory safety. Play a real-time survival game, build 2D and 3D battles, and expo
 - [YuriPlanet/vera20k](https://github.com/YuriPlanet/vera20k) - Red Alert 2: Yuri's Revenge reimplemented in Rust  用 Rust 重写的《红警2：尤里的复仇》
 - [bevyengine/bevy](https://github.com/bevyengine/bevy) - A refreshingly simple data-driven game engine built in Rust
@@ -1341,6 +1351,7 @@
 
 ## knowledge-graph 
 
+- [Graphicle-AI/graphicle](https://github.com/Graphicle-AI/graphicle) - Graphify, ported to Rust. Plus memory. Code graph and memory for your coding agents, in one Rust program. For Claude Code, Codex, Cursor and any MCP client.
 - [AVIDS2/memorix](https://github.com/AVIDS2/memorix) - Local-first memory for AI coding agents. Use MCP to share project decisions, code context and lessons across 20+ coding tools, including Claude Code, Codex and Cursor.
 - [relation-graph/relation-graph](https://github.com/relation-graph/relation-graph) - relation-graph is an  relationship graph component for React/Vue/Svelte relationship data visualization/edit. Through its slot-based customization model, users can fully customize graph elements with 
 
@@ -1516,6 +1527,8 @@
 
 ## mcp 
 
+- [Graphicle-AI/graphicle](https://github.com/Graphicle-AI/graphicle) - Graphify, ported to Rust. Plus memory. Code graph and memory for your coding agents, in one Rust program. For Claude Code, Codex, Cursor and any MCP client.
+- [Cygnux-Labs/Tracekit](https://github.com/Cygnux-Labs/Tracekit) - Tracekit records what your AI agents do, decides each tool call before it runs, and gives you a signed record anyone can verify offline: tamper-evident tracing, policy gates and cross-checks for AI ag
 - [sidwebworks/nit](https://github.com/sidwebworks/nit) - Code review for power users: go to definition and search across the repository in any pull request, from the keyboard. Runs on your computer.
 - [ZSeven-W/op-nova](https://github.com/ZSeven-W/op-nova) - OP Nova · 星启 — An AI-native game engine for macOS, Windows and Linux, built with Rust for faster execution and stronger memory safety. Play a real-time survival game, build 2D and 3D battles, and expo
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
@@ -1563,6 +1576,7 @@
 
 ## mcp-server 
 
+- [Graphicle-AI/graphicle](https://github.com/Graphicle-AI/graphicle) - Graphify, ported to Rust. Plus memory. Code graph and memory for your coding agents, in one Rust program. For Claude Code, Codex, Cursor and any MCP client.
 - [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No 
 - [taichuy/1flowbase](https://github.com/taichuy/1flowbase) - Build apps for humans and AI agents. A self-hosted, open-source platform with PostgreSQL, workflows, AI Gateway, MCP, and privacy masking. Connect Claude Code and Codex to your business data, track ag
 - [github/github-mcp-server](https://github.com/github/github-mcp-server) - GitHub's official MCP Server
@@ -1789,6 +1803,7 @@
 
 ## others 
 
+- [HelpCode-ai/anythingmcp](https://github.com/HelpCode-ai/anythingmcp) - Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy…) to Claude, ChatGPT, Microsoft Copilot and your agents. Memory, skills, knowledge gr
 - [Nerou2/mahou-shoujo-escape-godot](https://github.com/Nerou2/mahou-shoujo-escape-godot) - 魔法少女又白给了 · 逃出地下工厂 | Godot
 - [antfu/pulls.review](https://github.com/antfu/pulls.review) - A better way for review GitHub Pull Requests
 - [Ikaleio/dubias](https://github.com/Ikaleio/dubias) - Model fingerprint detection with a shared Web and Bun CLI reference bank
@@ -1993,7 +2008,6 @@
 - [chokcoco/CSS-Inspiration](https://github.com/chokcoco/CSS-Inspiration) - CSS Inspiration，在这里找到写 CSS 的灵感！
 - [h5bp/Front-end-Developer-Interview-Questions](https://github.com/h5bp/Front-end-Developer-Interview-Questions) - A list of helpful front-end related questions you can use to interview potential candidates, test yourself or completely ignore.
 - [zenany/weekly](https://github.com/zenany/weekly) - 汇总平时看到的好文章...
-- [RealKai42/qwerty-learner](https://github.com/RealKai42/qwerty-learner) - 为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers
 - [bluwy/vite-plugin-qrcode](https://github.com/bluwy/vite-plugin-qrcode) - Show QR code on server start
 - [heikaimu/vue3-waterfall-plugin](https://github.com/heikaimu/vue3-waterfall-plugin) - vue3 瀑布流插件，支持 PC 和移动端，支持 animate 的所有动画效果，支持图片懒加载
 - [imtaotao/danmu](https://github.com/imtaotao/danmu) - Collision detection, highly customized danmu screen styles, you deserve it. (碰撞检测，高度自定义的弹幕样式，你值得拥有) 😘
@@ -2162,7 +2176,7 @@
 - [Ludidi/amap-jsapi-plugins-types](https://github.com/Ludidi/amap-jsapi-plugins-types) - 高德地图 jsapi-2.0 插件DTS
 - [pekonchan/Blog](https://github.com/pekonchan/Blog) - 
 - [vuepress-theme-hope/vuepress-theme-hope](https://github.com/vuepress-theme-hope/vuepress-theme-hope) - A vuepress theme with tons of features✨
-- [ShiLinChenYing/RMMV-Plugins-SLCY](https://github.com/ShiLinChenYing/RMMV-Plugins-SLCY) - 石林尘影自制的RMMV插件合集。
+- [ShiLinChenYing/RMMV-Plugins-SLCY](https://github.com/ShiLinChenYing/RMMV-Plugins-SLCY) - 石林尘影自制的RMMV插件合集
 - [Sora-Shiro/RMMV-Learn](https://github.com/Sora-Shiro/RMMV-Learn) - RPG Maker MV Learning Note
 - [wangwangxingao/RMMV](https://github.com/wangwangxingao/RMMV) - 
 - [Tampermonkey/tampermonkey](https://github.com/Tampermonkey/tampermonkey) - Tampermonkey is the most popular userscript manager, with over 10 million users. It's available for Chrome, Microsoft Edge, Safari, Opera Next, and Firefox.
@@ -2331,6 +2345,7 @@
 - [bytedance/flowgram.ai](https://github.com/bytedance/flowgram.ai) - FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps developers build AI workflow platforms faster and simpler.
 - [wangeditor-next/wangEditor-next](https://github.com/wangeditor-next/wangEditor-next) - 基于 slate.js、支持 vue2、3、react、markdown、多人协同、易使用、可扩展的富文本编辑器
 - [shunyue1320/frontend-question](https://github.com/shunyue1320/frontend-question) - 🍓你不知道的前端知识
+- [RealKai42/qwerty-learner](https://github.com/RealKai42/qwerty-learner) - 为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers
 - [Y80/bmm](https://github.com/Y80/bmm) - 🤵 BMM - Your Personal Bookmark Manager | 你的专属书签管家
 - [chodocs/chodocs](https://github.com/chodocs/chodocs) - 一站式前端内容网站，包括学习路线、知识体系。用专栏形式更新，原创不易，Give a ⭐️ if this project helped you!
 - [trpc/trpc](https://github.com/trpc/trpc) - 🧙‍♀️  Move Fast and Break Nothing. End-to-end typesafe APIs made easy.
@@ -2398,6 +2413,7 @@
 
 ## rust 
 
+- [Graphicle-AI/graphicle](https://github.com/Graphicle-AI/graphicle) - Graphify, ported to Rust. Plus memory. Code graph and memory for your coding agents, in one Rust program. For Claude Code, Codex, Cursor and any MCP client.
 - [sidwebworks/nit](https://github.com/sidwebworks/nit) - Code review for power users: go to definition and search across the repository in any pull request, from the keyboard. Runs on your computer.
 - [ZSeven-W/op-nova](https://github.com/ZSeven-W/op-nova) - OP Nova · 星启 — An AI-native game engine for macOS, Windows and Linux, built with Rust for faster execution and stronger memory safety. Play a real-time survival game, build 2D and 3D battles, and expo
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
@@ -2623,6 +2639,11 @@
 - [Agents365-ai/video-podcast-maker](https://github.com/Agents365-ai/video-podcast-maker) - Agent skill that turns a topic into a narrated explainer video.
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) - 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 
+## tiktok 
+
+- [zyronon/douyin](https://github.com/zyronon/douyin) - Vue3 + Pinia 仿抖音，Vue 在移动端的最佳实践 .  Imitate TikTok ，Vue Best practices on Mobile
+- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) - 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
+
 ## trading 
 
 - [wquguru/nof0](https://github.com/wquguru/nof0) - Open-source AI trading arena. A full reproduction of NOF1 Alpha Arena for running and comparing LLM agents.
@@ -2634,6 +2655,7 @@
 
 ## typescript 
 
+- [Open-Yami-Community/yami-rpg-engine](https://github.com/Open-Yami-Community/yami-rpg-engine) - 一个由Yami开源的游戏引擎
 - [nexu-io/openmotion](https://github.com/nexu-io/openmotion) - The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A fu
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [VoltAgent/voltagent](https://github.com/VoltAgent/voltagent) - AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework
@@ -2684,6 +2706,7 @@
 - [bytedance/flowgram.ai](https://github.com/bytedance/flowgram.ai) - FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps developers build AI workflow platforms faster and simpler.
 - [pure-admin/vue-pure-admin](https://github.com/pure-admin/vue-pure-admin) - 全面ESM+Vue3+Vite+Element-Plus+TypeScript编写的一款后台管理系统（兼容移动端）
 - [xbmlz/uniapp-ts-template](https://github.com/xbmlz/uniapp-ts-template) - 🚀A template for uniapp with vue3.x and TypeScript.
+- [RealKai42/qwerty-learner](https://github.com/RealKai42/qwerty-learner) - 为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers
 - [artipub/artipub](https://github.com/artipub/artipub) - artipub: Simplify your cross-platform article publishing with a straightforward API. Publish content seamlessly to blogs, social media, and more without manual intervention. Perfect for content creato
 - [fantastic-admin/basic](https://github.com/fantastic-admin/basic) - ⭐⭐⭐⭐⭐ 面向 AI 编程的管理系统框架，兼容PC、移动端。AI-oriented management system framework, compatible with PC and mobile device.
 - [Whbbit1999/shadcn-vue-admin](https://github.com/Whbbit1999/shadcn-vue-admin) - Admin Dashboard UI crafted with Shadcn-vue, Vue3 and Vite. Built with responsiveness and accessibility in mind.管理面板 UI 采用 Shadcn-vue、Vue3 和 Vite 精心打造。构建时充分考虑了响应能力和可访问性。
@@ -2816,6 +2839,7 @@
 
 ## vue 
 
+- [Open-Yami-Community/yami-rpg-engine](https://github.com/Open-Yami-Community/yami-rpg-engine) - 一个由Yami开源的游戏引擎
 - [oiyojs/oiyo](https://github.com/oiyojs/oiyo) - 🍊 开箱即用 · 融合AI协作 · 优秀开发体验 · 超低心智成本 | 颠覆以往认知的 UniApp 增强型工程框架
 - [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) - An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG, an
 - [scalar/scalar](https://github.com/scalar/scalar) - Scalar is an open-source API platform:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　🌐 Modern REST API Client　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　📖 Beautiful API References　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　
