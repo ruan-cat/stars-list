@@ -61,7 +61,7 @@ jobs:
       - name: Validate artifact
         run: pnpm todo:validate -- artifacts/github-todos/ruan-cat.json
       - name: Upload scan artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: github-todos-${{ github.run_id }}
           path: |
