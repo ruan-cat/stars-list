@@ -95,6 +95,7 @@
 - [good-first-issue](#good-first-issue)
 - [google](#google)
 - [graphql](#graphql)
+- [gui](#gui)
 - [hacktoberfest](#hacktoberfest)
 - [html](#html)
 - [html-css-javascript](#html-css-javascript)
@@ -201,6 +202,7 @@
 - [ui](#ui)
 - [ui-design](#ui-design)
 - [v2ray](#v2ray)
+- [vibe-coding](#vibe-coding)
 - [video](#video)
 - [visualization](#visualization)
 - [vscode](#vscode)
@@ -217,6 +219,7 @@
 
 ## 3d 
 
+- [FyroxEngine/Fyrox](https://github.com/FyroxEngine/Fyrox) - 3D and 2D game engine written in Rust
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 - [Orillusion/orillusion](https://github.com/Orillusion/orillusion) - Orillusion is a pure Web3D rendering engine which is fully developed based on the WebGPU standard.
 - [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) - The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
@@ -1073,6 +1076,7 @@
 
 ## game-development 
 
+- [FyroxEngine/Fyrox](https://github.com/FyroxEngine/Fyrox) - 3D and 2D game engine written in Rust
 - [ZSeven-W/op-nova](https://github.com/ZSeven-W/op-nova) - OP Nova · 星启 — An AI-native game engine for macOS, Windows and Linux, built with Rust for faster execution and stronger memory safety. Play a real-time survival game, build 2D and 3D battles, and expo
 - [YuriPlanet/vera20k](https://github.com/YuriPlanet/vera20k) - Red Alert 2: Yuri's Revenge reimplemented in Rust  用 Rust 重写的《红警2：尤里的复仇》
 - [samuelcardillo/MMORPGMaker-MV](https://github.com/samuelcardillo/MMORPGMaker-MV) - Plugin to transform RPG Maker MZ to MMORPG Maker MZ
@@ -1084,6 +1088,7 @@
 
 ## game-engine 
 
+- [FyroxEngine/Fyrox](https://github.com/FyroxEngine/Fyrox) - 3D and 2D game engine written in Rust
 - [Open-Yami-Community/yami-rpg-engine](https://github.com/Open-Yami-Community/yami-rpg-engine) - 一个由Yami开源的游戏引擎
 - [Open-Yami-Community/yami-rpg-editor](https://github.com/Open-Yami-Community/yami-rpg-editor) - 一个由yami开源的游戏引擎
 - [ZSeven-W/op-nova](https://github.com/ZSeven-W/op-nova) - OP Nova · 星启 — An AI-native game engine for macOS, Windows and Linux, built with Rust for faster execution and stronger memory safety. Play a real-time survival game, build 2D and 3D battles, and expo
@@ -1093,6 +1098,7 @@
 
 ## gamedev 
 
+- [FyroxEngine/Fyrox](https://github.com/FyroxEngine/Fyrox) - 3D and 2D game engine written in Rust
 - [game1024/OpenSpeedy](https://github.com/game1024/OpenSpeedy) - 🎮 An open-source game speed modifier.
 - [EsotericSoftware/spine-runtimes](https://github.com/EsotericSoftware/spine-runtimes) - 2D skeletal animation runtimes for Spine.
 - [samuelcardillo/MMORPGMaker-MV](https://github.com/samuelcardillo/MMORPGMaker-MV) - Plugin to transform RPG Maker MZ to MMORPG Maker MZ
@@ -1173,6 +1179,10 @@
 - [storm-software/storm-ops](https://github.com/storm-software/storm-ops) - ⚙️ The Storm-Ops monorepo contains various configurations and tools used to manage the Storm Software repositories
 - [strapi/strapi](https://github.com/strapi/strapi) - 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.
 - [pengzhanbo/vite-plugin-mock-dev-server](https://github.com/pengzhanbo/vite-plugin-mock-dev-server) - 🚀mock-dev-server is injected into the vite development environment to simulate requests and data responses.在vite 开发环境中注入 mock-dev-server, 模拟请求和数据响应
+
+## gui 
+
+- [FyroxEngine/Fyrox](https://github.com/FyroxEngine/Fyrox) - 3D and 2D game engine written in Rust
 
 ## hacktoberfest 
 
@@ -1803,6 +1813,7 @@
 
 ## others 
 
+- [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust
 - [HelpCode-ai/anythingmcp](https://github.com/HelpCode-ai/anythingmcp) - Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy…) to Claude, ChatGPT, Microsoft Copilot and your agents. Memory, skills, knowledge gr
 - [Nerou2/mahou-shoujo-escape-godot](https://github.com/Nerou2/mahou-shoujo-escape-godot) - 魔法少女又白给了 · 逃出地下工厂 | Godot
 - [antfu/pulls.review](https://github.com/antfu/pulls.review) - A better way for review GitHub Pull Requests
@@ -2413,6 +2424,7 @@
 
 ## rust 
 
+- [FyroxEngine/Fyrox](https://github.com/FyroxEngine/Fyrox) - 3D and 2D game engine written in Rust
 - [Graphicle-AI/graphicle](https://github.com/Graphicle-AI/graphicle) - Graphify, ported to Rust. Plus memory. Code graph and memory for your coding agents, in one Rust program. For Claude Code, Codex, Cursor and any MCP client.
 - [sidwebworks/nit](https://github.com/sidwebworks/nit) - Code review for power users: go to definition and search across the repository in any pull request, from the keyboard. Runs on your computer.
 - [ZSeven-W/op-nova](https://github.com/ZSeven-W/op-nova) - OP Nova · 星启 — An AI-native game engine for macOS, Windows and Linux, built with Rust for faster execution and stronger memory safety. Play a real-time survival game, build 2D and 3D battles, and expo
@@ -2813,6 +2825,18 @@
 
 - [zizifn/edgetunnel](https://github.com/zizifn/edgetunnel) - Running V2ray inside edge/serverless runtime
 
+## vibe-coding 
+
+- [jazzenchen/agent-hud-open](https://github.com/jazzenchen/agent-hud-open) - A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your wa
+- [FGTCA/xqc-skill](https://github.com/FGTCA/xqc-skill) - 100% Vibe, 0% Coding — Agent-oriented ISA-xQc-v1 client emulation skill, exhausted-Claude voice protocol, and external xQcnese transpiler
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+- [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha
+- [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) - from vibe coding to agentic engineering - practice makes claude perfect
+- [datawhalechina/easy-vibe](https://github.com/datawhalechina/easy-vibe) - 💻  Vibe Coding 101｜Your First Course For AI Product Builders.
+- [nextify-limited/libra](https://github.com/nextify-limited/libra) - The open-source V0/Lovable alternative
+- [DeadWaveWave/demo2apk](https://github.com/DeadWaveWave/demo2apk) - Turn your Vibe Coding ideas into runnable Android Apps instantly
+- [nocobase/nocobase](https://github.com/nocobase/nocobase) - NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals,
+
 ## video 
 
 - [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No 
@@ -2934,7 +2958,7 @@
 - [yulimchen/vue3-h5-template](https://github.com/yulimchen/vue3-h5-template) - 🌱 A ready-to-use mobile project base template built with the Vue3, Vant, and Vite. | 基于 Vue3、Vite8、TypeScript/JavaScript、Tailwindcss、Vant4，开箱即用的移动端项目基础模板
 - [meetqy/vite-plugin-vue-docs-2](https://github.com/meetqy/vite-plugin-vue-docs-2) - Vite plugin - automatically generate Vue component documentation website.
 - [yue1123/vue3-baidu-map-gl](https://github.com/yue1123/vue3-baidu-map-gl) - 🎉百度地图 GL版 Vue3 组件库，baidu map gl components libary based on Vue3.0
-- [vue-final/vue-final-modal](https://github.com/vue-final/vue-final-modal) - 🍕Vue Final Modal is a tiny, renderless, mobile-friendly, feature-rich modal component for Vue.js.
+- [hunterliu1003/final-modal](https://github.com/hunterliu1003/final-modal) - 🍕Vue Final Modal is a tiny, renderless, mobile-friendly, feature-rich modal component for Vue.js.
 - [wsfe/vue-tree](https://github.com/wsfe/vue-tree) - 使用虚拟列表优化的 Vue 树组件 Vue tree component optimized using virtual list
 - [royalknight56/vtron](https://github.com/royalknight56/vtron) - Win10 Style Frontend Framework built with Vue3.基于Vue3的win10风格的UI框架.  windows10 in vue3
 - [chenbimo/yicode](https://github.com/chenbimo/yicode) - 前端之虎陈随易，耗时4年，潜心打造接口框架、VUE脚手架、后台管理模板、函数库等，为你节约时间，提高效率，早点回家，吃口热饭！
